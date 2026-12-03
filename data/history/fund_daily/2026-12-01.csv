@@ -262,7 +262,7 @@ code,date,nav,aum,units,units_change,currency,source,source_url,observed_at,anno
 00982D,2026-12-01,9.5314,6.36,66729000.0,0.0,TWD,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00982D,2026-12-02T22:12:08+00:00,,2026-12-02T22:12:08+00:00
 009830,2026-12-01,10.0,,,,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-02T22:12:08+00:00,,2026-12-02T22:12:08+00:00
 009833,2026-12-01,10.72,3.7,34543000.0,0.0,TWD,野村投信官網,https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=009833&tab=basic,2026-12-01T16:56:17+00:00,2026-12-02,2026-12-01T16:56:17+00:00
-009834,2026-12-01,15.01,4.73,31486000.0,0.0,TWD,貝萊德投信官網,https://www.blackrock.com/tw/products/354408/blackrock-ishares-world-gold-etf,2026-12-02T22:12:08+00:00,,2026-12-02T22:12:08+00:00
+009834,2026-12-01,15.01,4.73,31486000.0,0.0,TWD,貝萊德投信官網,https://www.blackrock.com/tw/products/354408/blackrock-ishares-world-gold-etf,2026-12-03T12:18:15+00:00,,2026-12-02T22:12:08+00:00
 009835,2026-12-01,15.21,3.33,21879000.0,0.0,TWD,貝萊德投信官網,https://www.blackrock.com/tw/products/354409/blackrock-ishares-world-mining-etf,2026-12-02T22:12:08+00:00,,2026-12-02T22:12:08+00:00
 00983A,2026-12-01,11.26,8.13,72186000.0,0.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-02T22:12:08+00:00,,2026-12-02T22:12:08+00:00
 00983D,2026-12-01,9.8061,8.75,89197000.0,500000.0,TWD,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00983D,2026-12-02T22:12:08+00:00,,2026-12-02T22:12:08+00:00
@@ -278,7 +278,7 @@ code,date,nav,aum,units,units_change,currency,source,source_url,observed_at,anno
 00990A,2026-12-01,12.93,282.57,2185522000.0,-6000000.0,TWD,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00990A,2026-12-02T22:12:08+00:00,,2026-12-02T22:12:08+00:00
 00990B,2026-12-01,9.7945,10.76,109850000.0,0.0,TWD,國泰投信官網,https://www.cathaysite.com.tw/ETF/purchase?code=EB,2026-12-02T22:12:08+00:00,,2026-12-02T22:12:08+00:00
 00991A,2026-12-01,13.55,671.01,4950416000.0,-1000000.0,TWD,復華投信官網,https://www.fhtrust.com.tw/api/assets?fundID=ETF23&qDate=2026%2F12%2F01,2026-12-01T16:56:17+00:00,,2026-12-01T16:56:17+00:00
-00991B,2026-12-01,14.9659,61.18,408828000.0,0.0,TWD,貝萊德投信官網,https://www.blackrock.com/tw/products/351827/blackrock-ishares-10+-year-usd-a-rated-corporate-bond-etf,2026-12-02T22:12:08+00:00,,2026-12-02T22:12:08+00:00
+00991B,2026-12-01,14.9659,61.18,408828000.0,0.0,TWD,貝萊德投信官網,https://www.blackrock.com/tw/products/351827/blackrock-ishares-10+-year-usd-a-rated-corporate-bond-etf,2026-12-03T12:18:15+00:00,,2026-12-02T22:12:08+00:00
 00992A,2026-12-01,13.73,441.29,3214455000.0,47000000.0,TWD,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/500/buyback,2026-12-01T16:56:17+00:00,,2026-12-01T16:56:17+00:00
 00993A,2026-12-01,10.35,80.2,774591000.0,21000000.0,TWD,安聯投信官網,https://etf.allianzgi.com.tw/etf-info/E0002,2026-12-01T16:56:17+00:00,2026-12-02,2026-12-01T16:56:17+00:00
 00995A,2026-12-01,13.18,38.55,292535000.0,0.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-01T16:56:17+00:00,,2026-12-01T16:56:17+00:00
