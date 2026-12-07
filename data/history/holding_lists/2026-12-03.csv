@@ -116,6 +116,7 @@ code,date,source,source_url,rows,stock_rows,missing_qty,weight_sum,complete,date
 00740B,2026-12-03,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00740B,193,0,0,97.654,1,基金資產頁明示「資料日期」,2026-12-04T09:38:03+08:00,2026-12-05T16:36:55+08:00
 00741B,2026-12-03,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00741B,161,0,0,96.9623,1,基金資產頁明示「資料日期」,2026-12-04T09:38:03+08:00,2026-12-05T16:36:55+08:00
 00746B,2026-12-03,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00746B,502,0,0,97.7786,1,基金資產頁明示「資料日期」,2026-12-04T09:38:03+08:00,2026-12-05T16:36:55+08:00
+00750B,2026-12-03,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J003,176,0,0,97.93,1,淨值欄名明示資料日期,2026-12-07T17:05:56+08:00,2026-12-07T17:05:56+08:00
 00751B,2026-12-03,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00751B,357,0,0,99.79,1,,2026-12-05T02:42:35+08:00,2026-12-05T02:42:35+08:00
 00752,2026-12-03,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,50,0,0,98.76,1,申購買回清單明示「淨值日期」,2026-12-05T02:42:35+08:00,2026-12-05T16:36:55+08:00
 00753L,2026-12-03,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2,0,0,202.5,1,申購買回清單明示「淨值日期」,2026-12-05T02:42:35+08:00,2026-12-05T16:36:55+08:00
@@ -134,6 +135,8 @@ code,date,source,source_url,rows,stock_rows,missing_qty,weight_sum,complete,date
 00771,2026-12-03,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00771,89,0,0,96.29,1,,2026-12-05T02:42:35+08:00,2026-12-05T02:42:35+08:00
 00772B,2026-12-03,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,568,0,0,98.15,1,申購買回清單明示「淨值日期」,2026-12-05T02:42:35+08:00,2026-12-05T16:36:55+08:00
 00773B,2026-12-03,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,87,0,0,98.36,1,申購買回清單明示「淨值日期」,2026-12-05T02:42:35+08:00,2026-12-05T16:36:55+08:00
+00777B,2026-12-03,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J004,352,0,0,97.91,1,淨值欄名明示資料日期,2026-12-07T17:05:56+08:00,2026-12-07T17:05:56+08:00
+00778B,2026-12-03,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J005,29,0,0,98.21,1,淨值欄名明示資料日期,2026-12-07T17:05:56+08:00,2026-12-07T17:05:56+08:00
 00780B,2026-12-03,國泰投信官網,https://www.cathaysite.com.tw/ETF/purchase?code=BI,48,0,0,99.74,1,,2026-12-05T02:42:35+08:00,2026-12-05T16:36:55+08:00
 00781B,2026-12-03,國泰投信官網,https://www.cathaysite.com.tw/ETF/purchase?code=BJ,97,0,0,99.05,1,,2026-12-05T02:42:35+08:00,2026-12-05T16:36:55+08:00
 00782B,2026-12-03,國泰投信官網,https://www.cathaysite.com.tw/ETF/purchase?code=BK,163,0,0,99.3,1,,2026-12-05T02:42:35+08:00,2026-12-05T16:36:55+08:00
@@ -148,6 +151,7 @@ code,date,source,source_url,rows,stock_rows,missing_qty,weight_sum,complete,date
 00795B,2026-12-03,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,40,0,0,98.91,1,申購買回清單明示「淨值日期」,2026-12-05T02:42:35+08:00,2026-12-05T16:36:55+08:00
 00799B,2026-12-03,國泰投信官網,https://www.cathaysite.com.tw/ETF/purchase?code=BQ,225,0,0,99.83,1,,2026-12-05T02:42:35+08:00,2026-12-05T16:36:55+08:00
 00830,2026-12-03,國泰投信官網,https://www.cathaysite.com.tw/ETF/purchase?code=BO,31,0,0,100.07,1,,2026-12-05T02:42:35+08:00,2026-12-05T16:36:55+08:00
+00840B,2026-12-03,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J007,243,0,0,97.75,1,淨值欄名明示資料日期,2026-12-07T17:05:56+08:00,2026-12-07T17:05:56+08:00
 00845B,2026-12-03,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00845B,190,0,0,96.7416,1,基金資產頁明示「資料日期」,2026-12-04T09:38:03+08:00,2026-12-05T16:36:55+08:00
 00846B,2026-12-03,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00846B,71,0,0,97.9084,1,基金資產頁明示「資料日期」,2026-12-04T09:38:03+08:00,2026-12-05T16:36:55+08:00
 00848B,2026-12-03,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,101,0,0,97.64,1,申購買回清單明示「淨值日期」,2026-12-05T02:42:35+08:00,2026-12-05T16:36:55+08:00
