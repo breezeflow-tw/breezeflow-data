@@ -5109,6 +5109,7 @@ code,date,asset_code,asset_name,kind,weight,qty,source,source_url
 00679B,2026-12-08,912810UY2,US TREASURY N/B 5.375% 11/15/2056,債券,1.24,56129558.01,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00679B
 00680L,2026-12-08,UB-202703,美國超長期政府債券期貨,期貨,200.54,4052.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00680L
 00681R,2026-12-08,UB-202703,美國超長期政府債券期貨,期貨,100.51,-48.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00681R
+00682U,2026-12-08,DX-202703,美元指數期貨,期貨,101.26,49.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00682U
 00683L,2026-12-08,DX-202703,美元指數期貨,期貨,199.2,152.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00683L
 00684R,2026-12-08,DX-202703,美元指數期貨,期貨,100.95,-41.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00684R
 00685L,2026-12-08,TX-202612,台指期202612,期貨,199.3841,23721.0,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/094/buyback
