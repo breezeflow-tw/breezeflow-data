@@ -4448,6 +4448,7 @@ code,date,asset_code,asset_name,kind,weight,qty,source,source_url
 00666R,2026-12-15,HHIZ6F,2026/12H股指數期貨,期貨,100.2029,-77.0,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00666R
 00670L,2026-12-15,NQZ6F,2026/12小型那斯達克100指數,期貨,202.1396,1582.0,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00670L
 00671R,2026-12-15,NQZ6F,2026/12小型那斯達克100指數,期貨,98.2548,-72.0,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00671R
+00673R,2026-12-15,CL-202702,輕原油,期貨,97.04,-3574.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00673R
 00674R,2026-12-15,GC-202702,CMX黃金100盎司期貨,期貨,102.7,-38.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00674R
 00675L,2026-12-15,97980579,富邦吉祥貨幣市場,基金,5.0002,67139533.3,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00675L
 00675L,2026-12-15,WTXF7F,2027/01台股指數期貨,期貨,200.4684,6268.0,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00675L
@@ -4736,6 +4737,7 @@ code,date,asset_code,asset_name,kind,weight,qty,source,source_url
 00679B,2026-12-15,912810UY2,US TREASURY N/B 5.375% 11/15/2056,債券,1.24,57447762.43,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00679B
 00680L,2026-12-15,UB-202703,美國超長期政府債券期貨,期貨,200.76,4087.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00680L
 00681R,2026-12-15,UB-202703,美國超長期政府債券期貨,期貨,100.46,-46.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00681R
+00682U,2026-12-15,DX-202703,美元指數期貨,期貨,101.63,49.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00682U
 00683L,2026-12-15,DX-202703,美元指數期貨,期貨,200.71,154.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00683L
 00684R,2026-12-15,DX-202703,美元指數期貨,期貨,100.8,-40.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00684R
 00685L,2026-12-15,TX-202701,台指期202701,期貨,200.7338,22691.0,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/094/buyback
