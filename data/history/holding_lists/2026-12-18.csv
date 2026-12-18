@@ -1,0 +1,84 @@
+code,date,source,source_url,rows,stock_rows,missing_qty,weight_sum,complete,date_basis,first_observed_at,observed_at
+00401A,2026-12-18,摩根投信官網,https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=TW00000401A1&country=tw&role=twetf&language=zh&userLoggedIn=false,54,53,0,93.1043,1,持股列 navDate／effectiveDate,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00403A,2026-12-18,統一投信官網,https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=63YTW,50,50,0,82.65,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00405A,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00405A,34,34,0,79.4509,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00406A,2026-12-18,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,58,57,0,105.51,1,申購買回清單明示「淨值日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00415A,2026-12-18,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/504/buyback,50,50,0,95.8729,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00418A,2026-12-18,復華投信官網,https://www.fhtrust.com.tw/api/assets?fundID=ETF27&qDate=2026%2F12%2F18,37,37,0,94.878,1,資產明細回傳日期與查詢的正式淨值日期一致,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+0050,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/0050,53,51,0,99.98,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+0051,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/0051,106,104,0,100.36,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+0052,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=0052,75,73,0,99.9987,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+0053,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/0053,369,366,0,100.12,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+0055,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/0055,15,14,0,100.41,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+0056,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/0056,56,55,0,99.91,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+0057,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=0057,73,72,0,99.9354,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+0061,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/0061,2,0,0,99.55,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+006201,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/006201,53,50,0,99.97,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+006203,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/006203,73,72,0,100.39,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+006205,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=006205,166,0,0,99.917,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+006206,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/006206,46,0,0,99.8,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+006207,2026-12-18,復華投信官網,https://www.fhtrust.com.tw/api/assets?fundID=ETF01&qDate=2026%2F12%2F18,248,0,0,99.654,1,資產明細回傳日期與查詢的正式淨值日期一致,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+006208,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=006208,51,50,0,99.9984,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00631L,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00631L,4,1,0,199.44,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00632R,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00632R,1,0,0,100.53,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00633L,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00633L,4,0,0,200.2775,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00634R,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00634R,2,0,0,100.4011,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00637L,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00637L,3,0,0,199.67,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00638R,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00638R,1,0,0,100.55,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00639,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00639,95,0,0,99.9436,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00640L,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00640L,2,0,0,198.9462,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00641R,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00641R,2,0,0,102.334,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00643,2026-12-18,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/069/buyback,97,0,0,99.9591,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00645,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00645,1038,0,0,99.6723,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00650L,2026-12-18,復華投信官網,https://www.fhtrust.com.tw/api/assets?fundID=ETF03&qDate=2026%2F12%2F18,1,0,0,199.38,1,資產明細回傳日期與查詢的正式淨值日期一致,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00651R,2026-12-18,復華投信官網,https://www.fhtrust.com.tw/api/assets?fundID=ETF04&qDate=2026%2F12%2F18,1,0,0,-99.77,1,資產明細回傳日期與查詢的正式淨值日期一致,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00661,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00661,226,0,0,100.17,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00665L,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00665L,1,0,0,199.1624,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00666R,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00666R,1,0,0,101.0336,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00675L,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00675L,2,0,0,203.3492,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00676R,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00676R,1,0,0,101.432,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00685L,2026-12-18,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/094/buyback,1,0,0,198.9256,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00686R,2026-12-18,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/095/buyback,1,0,0,100.622,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00692,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00692,101,100,0,100.0014,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00700,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00700,47,0,0,99.9008,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00713,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00713,66,65,0,97.77,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00730,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00730,31,30,0,100.0038,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00731,2026-12-18,復華投信官網,https://www.fhtrust.com.tw/api/assets?fundID=ETF08&qDate=2026%2F12%2F18,36,35,0,99.464,1,資產明細回傳日期與查詢的正式淨值日期一致,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00733,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00733,51,50,0,99.9962,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00783,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00783,476,0,0,99.8739,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00850,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00850,119,118,0,99.91,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00877,2026-12-18,復華投信官網,https://www.fhtrust.com.tw/api/assets?fundID=ETF19&qDate=2026%2F12%2F18,48,0,0,99.582,1,資產明細回傳日期與查詢的正式淨值日期一致,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00885,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00885,28,0,0,96.6762,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00891,2026-12-18,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,32,30,0,99.39,1,申購買回清單明示「淨值日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00892,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00892,32,30,0,100.0071,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00894,2026-12-18,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,31,30,0,99.42,1,申購買回清單明示「淨值日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00896,2026-12-18,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,51,50,0,99.32,1,申購買回清單明示「淨值日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00900,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00900,37,36,0,99.9725,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00912,2026-12-18,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,51,50,0,99.2,1,申購買回清單明示「淨值日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00919,2026-12-18,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/195/buyback,49,48,0,100.0949,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00923,2026-12-18,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/365/buyback,51,50,0,100.0554,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00927,2026-12-18,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/366/buyback,31,30,0,99.6587,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00928,2026-12-18,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,31,30,0,99.25,1,申購買回清單明示「淨值日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00929,2026-12-18,復華投信官網,https://www.fhtrust.com.tw/api/assets?fundID=ETF21&qDate=2026%2F12%2F18,51,50,0,100.053,1,資產明細回傳日期與查詢的正式淨值日期一致,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00934,2026-12-18,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,51,50,0,99.47,1,申購買回清單明示「淨值日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00935,2026-12-18,野村投信官網,https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00935&tab=basic,51,50,0,100.01,1,清單另列 CPcfdate；持股依淨值日期 CNavDt 保存,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00939,2026-12-18,統一投信官網,https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=46YTW,41,40,0,100.05,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00940,2026-12-18,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00940,51,50,0,99.64,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00944,2026-12-18,野村投信官網,https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00944&tab=basic,51,50,0,100.06,1,清單另列 CPcfdate；持股依淨值日期 CNavDt 保存,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00946,2026-12-18,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/388/buyback,51,50,0,99.9951,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00949,2026-12-18,復華投信官網,https://www.fhtrust.com.tw/api/assets?fundID=ETF22&qDate=2026%2F12%2F18,31,0,0,99.48,1,資產明細回傳日期與查詢的正式淨值日期一致,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00972,2026-12-18,野村投信官網,https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00972&tab=basic,51,0,0,99.94,1,清單另列 CPcfdate；持股依淨值日期 CNavDt 保存,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+009802,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=009802,51,50,0,100.0055,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+009809,2026-12-18,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=009809,51,50,0,99.9348,1,基金資產頁明示「資料日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00980A,2026-12-18,野村投信官網,https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00980A&tab=basic,48,47,0,95.39,1,清單另列 CPcfdate；持股依淨值日期 CNavDt 保存,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+009812,2026-12-18,野村投信官網,https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=009812&tab=basic,2,0,0,99.9,1,清單另列 CPcfdate；持股依淨值日期 CNavDt 保存,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00981A,2026-12-18,統一投信官網,https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=49YTW,51,50,0,98.33,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00982A,2026-12-18,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/399/buyback,55,55,0,96.6775,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+009833,2026-12-18,野村投信官網,https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=009833&tab=basic,31,0,0,98.85,1,清單另列 CPcfdate；持股依淨值日期 CNavDt 保存,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00984A,2026-12-18,安聯投信官網,https://etf.allianzgi.com.tw/etf-info/E0001,88,87,0,99.56,1,清單另列 CPcfdate；持股依淨值日期 CNavDt 保存,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00985A,2026-12-18,野村投信官網,https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=basic,50,50,0,90.12,1,清單另列 CPcfdate；持股依淨值日期 CNavDt 保存,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00991A,2026-12-18,復華投信官網,https://www.fhtrust.com.tw/api/assets?fundID=ETF23&qDate=2026%2F12%2F18,50,50,0,98.23,1,資產明細回傳日期與查詢的正式淨值日期一致,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00992A,2026-12-18,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/500/buyback,42,42,0,95.8968,1,,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00993A,2026-12-18,安聯投信官網,https://etf.allianzgi.com.tw/etf-info/E0002,50,50,0,92.86,1,清單另列 CPcfdate；持股依淨值日期 CNavDt 保存,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00995A,2026-12-18,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,57,57,0,94.69,1,申購買回清單明示「淨值日期」,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
+00999A,2026-12-18,野村投信官網,https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00999A&tab=basic,60,59,0,96.03,1,清單另列 CPcfdate；持股依淨值日期 CNavDt 保存,2026-12-19T00:10:02+08:00,2026-12-19T00:10:02+08:00
