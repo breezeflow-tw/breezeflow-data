@@ -3736,7 +3736,7 @@ code,date,asset_code,asset_name,kind,weight,qty,source,source_url
 00646,2026-12-16,HUM UN,HUMANA INC,股票,0.08,2805.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
 00646,2026-12-16,HWM UN,HOWMET AEROSPACE INC,股票,0.15,9314.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
 00646,2026-12-16,IBKR UQ,INTERACTIVE BROKERS GRO-CL A,股票,0.06,10582.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
-00646,2026-12-16,IBM UN,INTL BUSINESS MACHINES CORP,股票,0.41,22004.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
+00646,2026-12-16,IBM UN,INTL BUSINESS MACHINES CDR,股票,0.41,22004.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
 00646,2026-12-16,ICE UN,INTERCONTINENTAL EXCHANGE IN,股票,0.16,13112.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
 00646,2026-12-16,IDXX UQ,IDEXX LABORATORIES INC,股票,0.09,1840.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
 00646,2026-12-16,IEX UN,IDEX CORP,股票,0.03,1722.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
@@ -3926,7 +3926,7 @@ code,date,asset_code,asset_name,kind,weight,qty,source,source_url
 00646,2026-12-16,SWKS UQ,SKYWORKS SOLUTIONS INC,股票,0.03,5328.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
 00646,2026-12-16,SYF UN,SYNCHRONY FINANCIAL,股票,0.03,7599.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
 00646,2026-12-16,SYK UN,STRYKER CORP,股票,0.16,8152.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
-00646,2026-12-16,SYY UN,SYSCO CORP,股票,0.06,11177.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
+00646,2026-12-16,SYY UN,SYSCO HOLDINGS CORP,股票,0.06,11177.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
 00646,2026-12-16,T UN,AT&T INC,股票,0.25,160041.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
 00646,2026-12-16,TDG UN,TRANSDIGM GROUP INC,股票,0.11,1291.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
 00646,2026-12-16,TDY UN,TELEDYNE TECHNOLOGIES INC,股票,0.05,1083.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00646
@@ -10307,7 +10307,7 @@ code,date,asset_code,asset_name,kind,weight,qty,source,source_url
 00771,2026-12-16,KEY L,KEY 6.2 PERP,股票,1.62,4157.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00771
 00771,2026-12-16,LNC D,LNC 9 PERP,股票,0.95,2336.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00771
 00771,2026-12-16,MBINL,MBIN 7 5/8 PERP,股票,0.52,1594.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00771
-00771,2026-12-16,MTB H,MTB 8.59304 PERP,股票,0.69,1732.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00771
+00771,2026-12-16,MTB H,MTB 8.59654 PERP,股票,0.69,1732.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00771
 00771,2026-12-16,MTB J,MTB 7 1/2 PERP,股票,2.03,5196.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00771
 00771,2026-12-16,MTB K,MTB 6.35 PERP,股票,1.0,3118.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00771
 00771,2026-12-16,MTB L,MTB 6 5/8 PERP,股票,1.4,4156.0,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00771
