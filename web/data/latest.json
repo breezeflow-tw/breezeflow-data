@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T15:09:41+08:00",
+ "generated_at": "2026-12-26T01:06:22+08:00",
  "trade_date": "2026-12-24",
  "source": "live",
  "has_nav": true,
@@ -857,7 +857,7 @@
       "date_basis": "持股列 navDate／effectiveDate",
       "unverified_rows": 2,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00405A",
@@ -885,7 +885,7 @@
       "date_basis": "基金資產頁明示「資料日期」",
       "unverified_rows": 0,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00406A",
@@ -913,7 +913,7 @@
       "date_basis": "申購買回清單明示「淨值日期」",
       "unverified_rows": 4,
       "first_observed_at": "2026-12-25T15:09:31+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00418A",
@@ -941,7 +941,7 @@
       "date_basis": "資產明細回傳日期與查詢的正式淨值日期一致",
       "unverified_rows": 7,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00980A",
@@ -969,7 +969,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 0,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00984A",
@@ -997,7 +997,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 8,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00985A",
@@ -1025,7 +1025,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 1,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00991A",
@@ -1053,7 +1053,7 @@
       "date_basis": "資產明細回傳日期與查詢的正式淨值日期一致",
       "unverified_rows": 9,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00993A",
@@ -1081,7 +1081,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 1,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00995A",
@@ -1109,7 +1109,7 @@
       "date_basis": "申購買回清單明示「淨值日期」",
       "unverified_rows": 4,
       "first_observed_at": "2026-12-25T15:09:31+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00999A",
@@ -1137,7 +1137,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 5,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      }
     ],
     "stocks": [
@@ -2666,7 +2666,7 @@
       "date_basis": "持股列 navDate／effectiveDate",
       "unverified_rows": 2,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00405A",
@@ -2694,7 +2694,7 @@
       "date_basis": "基金資產頁明示「資料日期」",
       "unverified_rows": 0,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00406A",
@@ -2722,7 +2722,7 @@
       "date_basis": "申購買回清單明示「淨值日期」",
       "unverified_rows": 4,
       "first_observed_at": "2026-12-25T15:09:31+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00418A",
@@ -2750,7 +2750,7 @@
       "date_basis": "資產明細回傳日期與查詢的正式淨值日期一致",
       "unverified_rows": 7,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00980A",
@@ -2778,7 +2778,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 0,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00984A",
@@ -2806,7 +2806,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 8,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00985A",
@@ -2834,7 +2834,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 1,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00991A",
@@ -2862,7 +2862,7 @@
       "date_basis": "資產明細回傳日期與查詢的正式淨值日期一致",
       "unverified_rows": 9,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00993A",
@@ -2890,7 +2890,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 1,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00995A",
@@ -2918,7 +2918,7 @@
       "date_basis": "申購買回清單明示「淨值日期」",
       "unverified_rows": 4,
       "first_observed_at": "2026-12-25T15:09:31+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00999A",
@@ -2946,7 +2946,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 5,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      }
     ],
     "stocks": [
@@ -5707,7 +5707,7 @@
       "date_basis": "持股列 navDate／effectiveDate",
       "unverified_rows": 2,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00405A",
@@ -5735,7 +5735,7 @@
       "date_basis": "基金資產頁明示「資料日期」",
       "unverified_rows": 0,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00406A",
@@ -5763,7 +5763,7 @@
       "date_basis": "申購買回清單明示「淨值日期」",
       "unverified_rows": 4,
       "first_observed_at": "2026-12-25T15:09:31+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00418A",
@@ -5791,7 +5791,7 @@
       "date_basis": "資產明細回傳日期與查詢的正式淨值日期一致",
       "unverified_rows": 7,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00980A",
@@ -5819,7 +5819,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 0,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00984A",
@@ -5847,7 +5847,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 8,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00985A",
@@ -5875,7 +5875,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 1,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00991A",
@@ -5903,7 +5903,7 @@
       "date_basis": "資產明細回傳日期與查詢的正式淨值日期一致",
       "unverified_rows": 9,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00993A",
@@ -5931,7 +5931,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 1,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00995A",
@@ -5959,7 +5959,7 @@
       "date_basis": "申購買回清單明示「淨值日期」",
       "unverified_rows": 4,
       "first_observed_at": "2026-12-25T15:09:31+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      },
      {
       "code": "00999A",
@@ -5987,7 +5987,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 5,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-25T15:09:31+08:00"
+      "observed_at": "2026-12-26T01:06:13+08:00"
      }
     ],
     "stocks": []
@@ -6767,7 +6767,7 @@
       "url": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=TW00000401A1&country=tw&role=twetf&language=zh&userLoggedIn=false",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -6836,7 +6836,7 @@
         "url": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=TW00000401A1&country=tw&role=twetf&language=zh&userLoggedIn=false",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -7949,7 +7949,7 @@
       "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=63YTW",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -8018,7 +8018,7 @@
         "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=63YTW",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -8985,7 +8985,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00405A",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -9054,7 +9054,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00405A",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -9589,7 +9589,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -9658,7 +9658,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -10016,13 +10016,13 @@
    "index_name": null,
    "listed_date": "2026-06-24",
    "source_time": "20261224 17:00:02",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "凱基投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J024",
    "aum_source": "凱基投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": "按本基金淨資產價值每年0.75%之比率計算。",
-   "custodian_fee_text": "按本基金淨資產價值每年0.035%之比率計算。",
+   "mgmt_fee": 0.75,
+   "mgmt_fee_text": "0.75%",
+   "custodian_fee_text": "0.035%",
    "manager": "趙偉志",
    "risk_class": "RR4",
    "beneficiaries": 118020,
@@ -10123,7 +10123,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": null,
    "product": {
@@ -13515,7 +13515,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/504/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -13584,7 +13584,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/504/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -14440,7 +14440,7 @@
       "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF27&qDate=2026%2F12%2F24",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -14509,7 +14509,7 @@
         "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF27&qDate=2026%2F12%2F24",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -17085,18 +17085,26 @@
    "index_name": "臺灣50指數",
    "listed_date": "2003-06-30",
    "source_time": "20261224 13:31:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/0050",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": "依基金淨資產價值採階梯式計算，詳細費率載明於公開說明書",
-   "custodian_fee_text": "依基金淨資產價值採階梯式計算，詳細費率載明於公開說明書",
+   "mgmt_fee": 0.0686,
+   "mgmt_fee_text": "1. 1,000億(含)以下之部分：0.15%\n2. 逾1,000億(不含)~5,000億(含)之部分：0.10%\n3. 逾5,000億(不含)~1兆(含)之部分：0.08%\n4. 逾1兆(不含)之部分：0.05%\n依規模計算上述1.至4.總和，即為經理費用",
+   "custodian_fee_text": "1. 1兆元(含)以下之部分：0.03%\n2. 逾1兆元(不含)之部分：0.025%\n依規模計算上述1.至2.總和，即為保管費用",
    "manager": "陳重銓",
    "risk_class": "RR4",
    "beneficiaries": 4419170,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 1.4333,
+    "pe": 21.1694,
+    "pb": 5.1144,
+    "roe": 29.0134,
+    "beta": 1.0538,
+    "volatility": 33.2572
+   },
    "holdings_top": [
     {
      "asset_code": "2330",
@@ -17192,8 +17200,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": 4000000.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/0050",
    "expense": {
     "year": 2025,
     "mgmt": 0.11,
@@ -17272,7 +17281,6 @@
     "net": 3046.1,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -17324,7 +17332,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0050",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -17393,7 +17401,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0050",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -17676,18 +17684,26 @@
    "index_name": "臺灣中型100指數",
    "listed_date": "2006-08-31",
    "source_time": "20261224 13:31:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/0051",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產為新台幣1百億元以下按每年0.4%，逾1百億元且為3百億元以下按每年0.34%，逾3百億元時按每年0.3%之比率",
+   "mgmt_fee_text": "100億(含)以下：0.40%\n逾100億(不含)-300億(含) 以下：0.34%\n逾300億(不含)：0.30%",
    "custodian_fee_text": "0.035%",
    "manager": "程惇亞",
    "risk_class": "RR5",
    "beneficiaries": 13318,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 2.758,
+    "pe": 14.6329,
+    "pb": 1.6283,
+    "roe": 12.6963,
+    "beta": 0.8829,
+    "volatility": 30.8907
+   },
    "holdings_top": [
     {
      "asset_code": "2379",
@@ -17783,8 +17799,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": 0.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/0051",
    "expense": {
     "year": 2025,
     "mgmt": 0.4,
@@ -17864,7 +17881,6 @@
     "net": 1.77,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -17916,7 +17932,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0051",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -17985,7 +18001,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0051",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -18508,7 +18524,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=0052",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -18577,7 +18593,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=0052",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -18857,21 +18873,29 @@
    "fee": 0.55,
    "aum": 64.8,
    "units": 265904000.0,
-   "index_name": "電子類加權股價指數",
+   "index_name": "台灣電子類發行量加權股價指數",
    "listed_date": "2007-07-16",
    "source_time": "20261224 13:31:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/0053",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "依基金淨資產價值採階梯式計算，詳細費率載明於公開說明書。",
-   "custodian_fee_text": "依基金淨資產價值採階梯式計算，詳細費率載明於公開說明書。",
+   "mgmt_fee_text": "1. 1,000億(含)以下之部分：0.15%\n2. 逾1,000億(不含)~5,000億(含)之部分：0.10%\n3. 逾5,000億(不含)~1兆(含)之部分：0.08%\n4. 逾1兆(不含)之部分：0.05%\n依規模計算上述1.至4.總和，即為經理費用",
+   "custodian_fee_text": "1.1,000億(含)以下之部分：0.035%\n2.逾1,000億(不含)~5,000億(含)之部分：0.03%\n3.逾5,000億(不含)之部分：0.025%\n依規模計算上述1.至3.總和，即為保管費用",
    "manager": "陳威志",
    "risk_class": "RR5",
    "beneficiaries": 15178,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 1.4548,
+    "pe": 22.0985,
+    "pb": 5.6792,
+    "roe": 29.2398,
+    "beta": 1.1233,
+    "volatility": 35.375
+   },
    "holdings_top": [
     {
      "asset_code": "2330",
@@ -18967,8 +18991,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": 0.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/0053",
    "expense": {
     "year": 2025,
     "mgmt": 0.4,
@@ -19048,7 +19073,6 @@
     "net": 12.31,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -19100,7 +19124,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0053",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -19169,7 +19193,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0053",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -19400,21 +19424,29 @@
    "fee": 0.56,
    "aum": 63.19,
    "units": 166154000.0,
-   "index_name": "MSCI台灣金融指數",
+   "index_name": "MSCI臺灣金融指數",
    "listed_date": "2007-07-16",
    "source_time": "20261224 13:31:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/0055",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產為新台幣1百億元(含)以下時按每年0.40%，逾1百億元(不含)且為3百億元(含)以下時按每年0.34%，逾3百億元(不含)時按每年0.3%之比率",
+   "mgmt_fee_text": "100億(含)以下：0.40%\n逾100億(不含)-300億(含) 以下：0.34%\n逾300億(不含)：0.30%",
    "custodian_fee_text": "0.035%",
    "manager": "程惇亞",
    "risk_class": "RR5",
    "beneficiaries": 23270,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 3.2005,
+    "pe": 13.113,
+    "pb": 1.5885,
+    "roe": 11.555,
+    "beta": 0.4456,
+    "volatility": 24.4272
+   },
    "holdings_top": [
     {
      "asset_code": "2881",
@@ -19510,8 +19542,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": 0.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/0055",
    "expense": {
     "year": 2025,
     "mgmt": 0.4,
@@ -19591,7 +19624,6 @@
     "net": 9.05,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -19643,7 +19675,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0055",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -19712,7 +19744,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0055",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -19995,18 +20027,26 @@
    "index_name": "臺灣高股息指數",
    "listed_date": "2007-12-26",
    "source_time": "20261224 13:31:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/0056",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值為新台幣一百億(含)以下時，每年按基金淨資產價值之0.4%；一百億(不含)且為三百億(含以下)時，按淨資產價值每年0.34%；逾三百億(不含)時按每年淨資產0.3%計算",
+   "mgmt_fee_text": "100億(含)以下：0.40%\n逾100億(不含)-300億(含) 以下：0.34%\n逾300億(不含)：0.30%",
    "custodian_fee_text": "0.035%",
    "manager": "陳威志",
    "risk_class": "RR4",
    "beneficiaries": 1928704,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 3.2221,
+    "pe": 12.6591,
+    "pb": 1.9975,
+    "roe": 12.7112,
+    "beta": 0.781,
+    "volatility": 27.9142
+   },
    "holdings_top": [
     {
      "asset_code": "2382",
@@ -20102,8 +20142,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": 5000000.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/0056",
    "expense": {
     "year": 2025,
     "mgmt": 0.3,
@@ -20183,7 +20224,6 @@
     "net": 408.24,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -20235,7 +20275,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0056",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -20304,7 +20344,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0056",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -20827,7 +20867,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=0057",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -20896,7 +20936,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=0057",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -21176,12 +21216,12 @@
    "fee": 0.4,
    "aum": 19.76,
    "units": 90116000.0,
-   "index_name": "滬深300指數",
+   "index_name": "標智滬深300中國指數基金",
    "listed_date": "2009-08-17",
    "source_time": "20261224 17:00:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/0061",
    "aum_source": "元大投信官網",
    "mgmt_fee": 0.3,
    "mgmt_fee_text": "0.3%",
@@ -21214,8 +21254,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": 0.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/0061",
    "expense": {
     "year": 2025,
     "mgmt": 0.3,
@@ -21290,7 +21331,6 @@
     "net": -0.56,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -21342,7 +21382,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0061",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -21411,7 +21451,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0061",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -21691,21 +21731,29 @@
    "fee": 0.63,
    "aum": 9.47,
    "units": 32946000.0,
-   "index_name": null,
-   "listed_date": null,
+   "index_name": "富櫃五十指數",
+   "listed_date": "2011-01-27",
    "source_time": "20261224 13:31:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/006201",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值為新台幣一百億(含)以下時，每年按基金淨資產價值之0.4%；一百億(不含)且為三百億(含以下)時，按淨資產價值每年0.34%；逾三百億(不含)時按每年淨資產0.3%計算",
+   "mgmt_fee_text": "100億(含)以下：0.40%\n逾100億(不含)-300億(含) 以下：0.34%\n逾300億(不含)：0.30%",
    "custodian_fee_text": "0.035%",
    "manager": "陳重銓",
    "risk_class": "RR5",
    "beneficiaries": 5550,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 1.8881,
+    "pe": 17.5802,
+    "pb": 4.5257,
+    "roe": 24.3607,
+    "beta": 1.3483,
+    "volatility": 48.3891
+   },
    "holdings_top": [
     {
      "asset_code": "5274",
@@ -21801,8 +21849,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": 0.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/006201",
    "expense": {
     "year": 2025,
     "mgmt": 0.4,
@@ -21882,7 +21931,6 @@
     "net": 1.83,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -21934,7 +21982,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/006201",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -22003,7 +22051,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/006201",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -22283,12 +22331,12 @@
    "fee": 0.45,
    "aum": 16.43,
    "units": 10218000.0,
-   "index_name": "MSCI&#174;臺灣指數",
+   "index_name": "MSCI臺灣指數",
    "listed_date": "2011-05-12",
    "source_time": "20261224 13:31:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/006203",
    "aum_source": "元大投信官網",
    "mgmt_fee": 0.3,
    "mgmt_fee_text": "0.3%",
@@ -22297,7 +22345,15 @@
    "risk_class": "RR4",
    "beneficiaries": 3165,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 1.4895,
+    "pe": 21.7165,
+    "pb": 4.8133,
+    "roe": 28.6114,
+    "beta": 1.0565,
+    "volatility": 33.2559
+   },
    "holdings_top": [
     {
      "asset_code": "2330",
@@ -22393,8 +22449,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": 0.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/006203",
    "expense": {
     "year": 2025,
     "mgmt": 0.3,
@@ -22474,7 +22531,6 @@
     "net": 0.0,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -22526,7 +22582,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/006203",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -22595,7 +22651,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/006203",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -23456,7 +23512,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=006205",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -23525,7 +23581,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=006205",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -23808,18 +23864,26 @@
    "index_name": "上證50指數",
    "listed_date": "2012-05-11",
    "source_time": "20261224 17:00:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/006206",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "1.淨資產價值於於新臺幣100億元(含)以下時，按每年0.99%之比率計算。2.逾新臺幣100億元(不含)且為150億元(含)以下時，按每年0.70%之比率計算。3.逾新臺幣150億元(不含)且為200億元(含)以下時，按每年0.60%之比率計算。4.逾新臺幣200億元(不含)時，按每年0.50%之比率計算。",
-   "custodian_fee_text": "0.10%",
+   "mgmt_fee_text": "100億以下(含)：0.99%      \n100億以上~150億(含)：0.70%\n150億以上~200億(含)：0.60%\n200億以上:0.50%",
+   "custodian_fee_text": "0.1%",
    "manager": "李舒禾",
    "risk_class": "RR5",
    "beneficiaries": 3050,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 2.9945,
+    "pe": 12.3786,
+    "pb": 1.5125,
+    "roe": 17.0819,
+    "beta": 0.7788,
+    "volatility": 14.0249
+   },
    "holdings_top": [
     {
      "asset_code": "600519 CH",
@@ -23915,8 +23979,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": 0.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/006206",
    "expense": {
     "year": 2025,
     "mgmt": 0.99,
@@ -23991,7 +24056,6 @@
     "net": -0.38,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -24043,7 +24107,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/006206",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -24112,7 +24176,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/006206",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -24630,7 +24694,7 @@
       "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF01&qDate=2026%2F12%2F24",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -24699,7 +24763,7 @@
         "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF01&qDate=2026%2F12%2F24",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -25222,7 +25286,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=006208",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -25291,7 +25355,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=006208",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -25897,15 +25961,15 @@
    "fee": 1.16,
    "aum": 2679.49,
    "units": 11407848000.0,
-   "index_name": "臺灣50指數",
+   "index_name": "臺灣50指數 【本基金為槓桿型指數股票型基金，以追蹤臺灣50指數單日正向2倍報酬之績效表現為操作目標】",
    "listed_date": "2014-10-31",
    "source_time": "20261224 13:31:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00631L",
    "aum_source": "元大投信官網",
    "mgmt_fee": 1.0,
-   "mgmt_fee_text": "1%",
+   "mgmt_fee_text": "1.00%",
    "custodian_fee_text": "0.04%",
    "manager": "曾逸江",
    "risk_class": "RR5",
@@ -25953,8 +26017,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": -53500000.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00631L",
    "expense": {
     "year": 2025,
     "mgmt": 1.0,
@@ -26029,7 +26094,6 @@
     "net": 697.59,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -26081,7 +26145,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00631L",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -26150,7 +26214,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00631L",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -26430,15 +26494,15 @@
    "fee": 1.11,
    "aum": 257.99,
    "units": 2267707730.0,
-   "index_name": "臺灣50指數",
+   "index_name": "臺灣50指數  【本基金為槓桿型指數股票型基金，以追蹤臺灣50指數單日反向1倍報酬之績效表現為操作目標】",
    "listed_date": "2014-10-31",
    "source_time": "20261224 13:31:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00632R",
    "aum_source": "元大投信官網",
    "mgmt_fee": 1.0,
-   "mgmt_fee_text": "1%",
+   "mgmt_fee_text": "1.00%",
    "custodian_fee_text": "0.04%",
    "manager": "陳威志",
    "risk_class": "RR5",
@@ -26459,8 +26523,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": 0.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00632R",
    "expense": {
     "year": 2025,
     "mgmt": 1.0,
@@ -26535,7 +26600,6 @@
     "net": -22.69,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -26587,7 +26651,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00632R",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -26656,7 +26720,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00632R",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -27120,7 +27184,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00633L",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -27189,7 +27253,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00633L",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -27635,7 +27699,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00634R",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -27704,7 +27768,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00634R",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -27984,20 +28048,20 @@
    "fee": null,
    "aum": 124.53,
    "units": 338514000.0,
-   "index_name": "標普高盛黃金ER指數",
+   "index_name": "標普高盛黃金超額回報指數",
    "listed_date": "2015-04-15",
    "source_time": "20261224 17:00:00",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": null,
-   "custodian_fee_text": null,
-   "manager": null,
-   "risk_class": null,
-   "beneficiaries": null,
-   "beneficiaries_month": null,
+   "mgmt_fee": 1.0,
+   "mgmt_fee_text": "1.00%",
+   "custodian_fee_text": "0.15%",
+   "manager": "洪佑銘",
+   "risk_class": "中波動度",
+   "beneficiaries": 58482,
+   "beneficiaries_month": "2026-11",
    "stats": null,
    "holdings_top": [
     {
@@ -28013,8 +28077,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": null,
-   "beneficiaries_source": null,
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00635U",
    "expense": null,
    "product": {
     "asset_class": "期貨",
@@ -28981,9 +29046,9 @@
    "index_name": "滬深300日報酬正向兩倍指數",
    "listed_date": "2015-05-18",
    "source_time": "20261224 17:00:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00637L",
    "aum_source": "元大投信官網",
    "mgmt_fee": 0.99,
    "mgmt_fee_text": "0.99%",
@@ -29034,8 +29099,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": 0.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00637L",
    "expense": {
     "year": 2025,
     "mgmt": 0.98,
@@ -29110,7 +29176,6 @@
     "net": -7.49,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -29162,7 +29227,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00637L",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -29231,7 +29296,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00637L",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -29465,9 +29530,9 @@
    "index_name": "滬深300日報酬反向一倍指數",
    "listed_date": "2015-05-18",
    "source_time": "20261224 17:00:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00638R",
    "aum_source": "元大投信官網",
    "mgmt_fee": 0.99,
    "mgmt_fee_text": "0.99%",
@@ -29491,8 +29556,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": 0.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00638R",
    "expense": {
     "year": 2025,
     "mgmt": 0.99,
@@ -29567,7 +29633,6 @@
     "net": -0.18,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -29619,7 +29684,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00638R",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -29688,7 +29753,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00638R",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -30206,7 +30271,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00639",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -30275,7 +30340,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00639",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -30721,7 +30786,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00640L",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -30790,7 +30855,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00640L",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -31236,7 +31301,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00641R",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -31305,7 +31370,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00641R",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -31592,13 +31657,13 @@
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": null,
-   "custodian_fee_text": null,
-   "manager": null,
-   "risk_class": null,
-   "beneficiaries": null,
-   "beneficiaries_month": null,
+   "mgmt_fee": 1.0,
+   "mgmt_fee_text": "1.00%",
+   "custodian_fee_text": "0.15%",
+   "manager": "黃議玄",
+   "risk_class": "高波動度",
+   "beneficiaries": 6756,
+   "beneficiaries_month": "2026-11",
    "stats": null,
    "holdings_top": [
     {
@@ -31614,8 +31679,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": null,
-   "beneficiaries_source": null,
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00642U",
    "expense": null,
    "product": {
     "asset_class": "期貨",
@@ -32063,7 +32129,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/069/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -32132,7 +32198,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/069/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -32976,7 +33042,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00645",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -33045,7 +33111,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00645",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -33333,13 +33399,21 @@
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "(一)本基金淨資產價值於新台幣二十億元(含)以下時，按每年百分之零點伍零(0.5%)之比率計算。(二)本基金淨資產逾新台幣二十億元(不含)且為新台幣五十億元(含)以下時，按每年百分之零點肆零(0.4%)比率計算。(三)本基金淨資產價值逾新台幣五十億元(不含)時，按每年百分之零點之參零(0.3%)之比率計算",
-   "custodian_fee_text": "(一)本基金淨資產價值於新台幣伍拾億元(含)以下時，按每年百分之零點壹壹(0.11%)之比率計算。(二)本基金淨資產逾新台幣伍拾億元(不含)且為新台幣壹佰億元(含)以下時，按每年百分之零點壹零(0.10%)比率計算。(三)本基金淨資產逾新台幣壹佰億元(不含)且為新台幣貳佰億元(含)以下時，按每年百分之零點零捌(0.08%)比率計算。(四)本基金淨資產逾新台幣貳佰億元(不含)時，按每年百分之零點零陸(0.06%)比率計算。",
+   "mgmt_fee_text": "20億(含)以下：0.50%\n逾20億(不含)~50億(含)以下：0.40%\n逾50億(不含): 0.30%",
+   "custodian_fee_text": "50億(含)以下：0.11%\n逾50億(不含)~100億(含)以下：0.10%\n逾100億(不含)~200億(含)以下：0.08%\n逾200億(不含): 0.06%",
    "manager": "盧永祥",
    "risk_class": "RR4",
    "beneficiaries": 124751,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 1.1229,
+    "pe": 22.4724,
+    "pb": 4.9334,
+    "roe": 23.8104,
+    "beta": 0.9988,
+    "volatility": 14.4831
+   },
    "holdings_top": [
     {
      "asset_code": "AAPL UQ",
@@ -33435,8 +33509,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00646",
    "expense": {
     "year": 2025,
     "mgmt": 0.3,
@@ -33511,7 +33586,6 @@
     "net": 2.39,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -33859,8 +33933,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00647L",
    "expense": {
     "year": 2025,
     "mgmt": 0.99,
@@ -33935,7 +34010,6 @@
     "net": 0.0,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -34254,7 +34328,7 @@
    "fee": 1.31,
    "aum": 5.12,
    "units": 124688000.0,
-   "index_name": "標普500反向指數",
+   "index_name": "標普500 反向指數",
    "listed_date": "2015-12-14",
    "source_time": "20261224 17:00:00",
    "nav_source": "證交所（投信預估淨值）",
@@ -34283,8 +34357,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00648R",
    "expense": {
     "year": 2025,
     "mgmt": 0.99,
@@ -34359,7 +34434,6 @@
     "net": -0.64,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -34844,7 +34918,7 @@
       "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF03&qDate=2026%2F12%2F24",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -34913,7 +34987,7 @@
         "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF03&qDate=2026%2F12%2F24",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -35350,7 +35424,7 @@
       "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF04&qDate=2026%2F12%2F24",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -35419,7 +35493,7 @@
         "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF04&qDate=2026%2F12%2F24",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -38467,7 +38541,7 @@
    "fee": 0.96,
    "aum": 3.21,
    "units": 7031000.0,
-   "index_name": "歐洲 STOXX50 指數",
+   "index_name": "歐洲STOXX50指數",
    "listed_date": "2016-06-15",
    "source_time": "20261224 17:00:00",
    "nav_source": "證交所（投信預估淨值）",
@@ -38475,13 +38549,21 @@
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "(一)本基金淨資產價值於新臺幣貳拾億元(含)以下時，按每年百分之零點伍零(0.50%)之比率計算;(二)本基金淨資產價值逾新臺幣貳拾億元(不含)且為新臺幣伍拾億元(含)以下，按每年百分之零點肆零(0.40%)之比率計算。(三)本基金淨資產價值逾新臺幣伍拾億元(不含)時，按每年百分之零點參零(0.30%)之比率計算。",
+   "mgmt_fee_text": "20億(含)以下：0.50%\n逾20億(不含)~50億(含)以下：0.40%\n逾50億(不含): 0.30%",
    "custodian_fee_text": "0.24%",
    "manager": "許家瑋",
    "risk_class": "RR4",
    "beneficiaries": 1061,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 2.7558,
+    "pe": 16.322,
+    "pb": 2.4187,
+    "roe": 18.7555,
+    "beta": 1.1655,
+    "volatility": 16.8312
+   },
    "holdings_top": [
     {
      "asset_code": "ASML NA",
@@ -38577,8 +38659,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00660",
    "expense": {
     "year": 2025,
     "mgmt": 0.5,
@@ -38653,7 +38736,6 @@
     "net": 0.0,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -38975,18 +39057,26 @@
    "index_name": "日經225指數",
    "listed_date": "2016-06-15",
    "source_time": "20261224 17:00:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00661",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新台幣二十億元(含)以下時，按每年百分之零點伍零(0.5%)之比率計算;本基金淨資產逾新台幣二十億元(不含)且為新台幣五十億元(含)以下時按每年百分之零點肆零(0.4%)比率計算;本基金淨資產價值逾新台幣五十億元(不含)時，按每年百分之零點之參零(0.3%)之比率計算",
-   "custodian_fee_text": "0.2%",
+   "mgmt_fee_text": "20億(含)以下：0.50%\n逾20億(不含)~50億(含)以下：0.40%\n逾50億(不含): 0.30%",
+   "custodian_fee_text": "0.20%",
    "manager": "許家瑋",
    "risk_class": "RR4",
    "beneficiaries": 7206,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 1.5888,
+    "pe": 20.0515,
+    "pb": 2.4787,
+    "roe": 20.8005,
+    "beta": 1.0748,
+    "volatility": 25.2238
+   },
    "holdings_top": [
     {
      "asset_code": "9983 JT",
@@ -39082,8 +39172,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": 0.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00661",
    "expense": {
     "year": 2025,
     "mgmt": 0.5,
@@ -39158,7 +39249,6 @@
     "net": 0.0,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -39210,7 +39300,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00661",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -39279,7 +39369,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00661",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -40873,7 +40963,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00665L",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -40942,7 +41032,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00665L",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -41358,7 +41448,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00666R",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -41427,7 +41517,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00666R",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -43642,13 +43732,13 @@
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": null,
-   "custodian_fee_text": null,
-   "manager": null,
-   "risk_class": null,
-   "beneficiaries": null,
-   "beneficiaries_month": null,
+   "mgmt_fee": 1.0,
+   "mgmt_fee_text": "1.00%",
+   "custodian_fee_text": "0.15%",
+   "manager": "洪佑銘",
+   "risk_class": "高波動度",
+   "beneficiaries": 12193,
+   "beneficiaries_month": "2026-11",
    "stats": null,
    "holdings_top": [
     {
@@ -43664,8 +43754,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": null,
-   "beneficiaries_source": null,
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00673R",
    "expense": null,
    "product": {
     "asset_class": "期貨",
@@ -43882,13 +43973,13 @@
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": null,
-   "custodian_fee_text": null,
-   "manager": null,
-   "risk_class": null,
-   "beneficiaries": null,
-   "beneficiaries_month": null,
+   "mgmt_fee": 1.0,
+   "mgmt_fee_text": "1.00%",
+   "custodian_fee_text": "0.15%",
+   "manager": "陳易廷",
+   "risk_class": "中波動度",
+   "beneficiaries": 1194,
+   "beneficiaries_month": "2026-11",
    "stats": null,
    "holdings_top": [
     {
@@ -43904,8 +43995,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": null,
-   "beneficiaries_source": null,
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00674R",
    "expense": null,
    "product": {
     "asset_class": "期貨",
@@ -44281,7 +44373,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00675L",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -44350,7 +44442,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00675L",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -44787,7 +44879,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00676R",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -44856,7 +44948,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00676R",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -45641,16 +45733,16 @@
    "fee": 0.14,
    "aum": 1480.53,
    "units": 5628692000.0,
-   "index_name": null,
-   "listed_date": null,
+   "index_name": "ICE美國政府20+年期債券指數",
+   "listed_date": "2017-01-17",
    "source_time": "20261224 17:00:00",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣貳佰億元（含）以下時，按每年0.12%之比率計算；淨資產價值逾新臺幣貳佰億元（不含）時，按每年0.1%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣參拾億元（含）以下時，按每年0.10%之比率計算；淨資產價值逾新臺幣參拾億元（不含）且為新臺幣貳佰億元（含）以下時，按每年0.07%之比率計算；淨資產價值逾新臺幣貳佰億元（不含）且為新臺幣伍佰億元（含）以下時，按每年0.06%之比率計算；本基金淨資產價值逾新臺幣伍佰億元（不含）時，按每年0.04%之比率計算。",
+   "mgmt_fee_text": "200億以下(含)：0.12%\n200億以上: 0.10%",
+   "custodian_fee_text": "30億以下(含)：0.10%\n30億以上~200億(含)：0.07%\n200億以上~500億(含)：0.06%\n500億以上:0.04%",
    "manager": "周宜縉",
    "risk_class": "RR2",
    "beneficiaries": 225005,
@@ -45751,8 +45843,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00679B",
    "expense": {
     "year": 2025,
     "mgmt": 0.1,
@@ -45832,7 +45925,6 @@
     "net": -92.51,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -46159,7 +46251,7 @@
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值為新台幣10億(含)以下時，按每年百分之零點參捌(0.38%)之比率計算；逾新臺幣10億(不含)時，按每年百分之零點柒伍(0.75%)之比率計算。",
+   "mgmt_fee_text": "1億以下(含)：0.38%\n1億以上：0.75%",
    "custodian_fee_text": "0.21%",
    "manager": "蕭開豪",
    "risk_class": "RR3",
@@ -46180,8 +46272,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00680L",
    "expense": {
     "year": 2025,
     "mgmt": 0.75,
@@ -46256,7 +46349,6 @@
     "net": -12.1,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -46604,8 +46696,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00681R",
    "expense": {
     "year": 2025,
     "mgmt": 0.75,
@@ -46680,7 +46773,6 @@
     "net": 0.0,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -47006,13 +47098,13 @@
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": null,
-   "custodian_fee_text": null,
-   "manager": null,
-   "risk_class": null,
-   "beneficiaries": null,
-   "beneficiaries_month": null,
+   "mgmt_fee": 0.5,
+   "mgmt_fee_text": "0.50%",
+   "custodian_fee_text": "0.15%",
+   "manager": "黃議玄",
+   "risk_class": "低波動度",
+   "beneficiaries": 260,
+   "beneficiaries_month": "2026-11",
    "stats": null,
    "holdings_top": [
     {
@@ -47028,8 +47120,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": null,
-   "beneficiaries_source": null,
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00682U",
    "expense": null,
    "product": {
     "asset_class": "期貨",
@@ -47225,13 +47318,13 @@
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": null,
-   "custodian_fee_text": null,
-   "manager": null,
-   "risk_class": null,
-   "beneficiaries": null,
-   "beneficiaries_month": null,
+   "mgmt_fee": 0.8,
+   "mgmt_fee_text": "0.80%",
+   "custodian_fee_text": "0.15%",
+   "manager": "陳易廷",
+   "risk_class": "中波動度",
+   "beneficiaries": 278,
+   "beneficiaries_month": "2026-11",
    "stats": null,
    "holdings_top": [
     {
@@ -47247,8 +47340,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": null,
-   "beneficiaries_source": null,
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00683L",
    "expense": null,
    "product": {
     "asset_class": "期貨",
@@ -47444,13 +47538,13 @@
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": null,
-   "custodian_fee_text": null,
-   "manager": null,
-   "risk_class": null,
-   "beneficiaries": null,
-   "beneficiaries_month": null,
+   "mgmt_fee": 0.8,
+   "mgmt_fee_text": "0.80%",
+   "custodian_fee_text": "0.15%",
+   "manager": "潘昶安",
+   "risk_class": "低波動度",
+   "beneficiaries": 174,
+   "beneficiaries_month": "2026-11",
    "stats": null,
    "holdings_top": [
     {
@@ -47466,8 +47560,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": null,
-   "beneficiaries_source": null,
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00684R",
    "expense": null,
    "product": {
     "asset_class": "期貨",
@@ -47834,7 +47929,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/094/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -47903,7 +47998,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/094/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -48340,7 +48435,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/095/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -48409,7 +48504,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/095/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -50682,7 +50777,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00692",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -50751,7 +50846,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00692",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -52788,8 +52883,8 @@
    "fee": 0.37,
    "aum": 23.94,
    "units": 66712000.0,
-   "index_name": null,
-   "listed_date": null,
+   "index_name": "ICE美國政府7-10年期債券指數",
+   "listed_date": "2017-06-23",
    "source_time": "20261224 17:00:00",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
@@ -52797,7 +52892,7 @@
    "aum_source": "元大投信官網",
    "mgmt_fee": 0.2,
    "mgmt_fee_text": "0.20%",
-   "custodian_fee_text": "本基金淨資產價值為新台幣30億(含)以下時，每年按基金淨資產價值之0.1%計算；30億(不含)且為新臺幣200億(含)以下時，每年按基金淨資產價值之0.06%計算；逾新臺幣200億(不含)時，每年按基金淨資產價值之0.04%計算。",
+   "custodian_fee_text": "30億以下(含)：0.10%\n30億~200億(含)：0.06%\n200億以上：0.04%",
    "manager": "周宜縉",
    "risk_class": "RR2",
    "beneficiaries": 6771,
@@ -52898,8 +52993,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00697B",
    "expense": {
     "year": 2025,
     "mgmt": 0.2,
@@ -52979,7 +53075,6 @@
     "net": -1.98,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -53536,7 +53631,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00700",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -53605,7 +53700,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00700",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -55054,13 +55149,13 @@
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": null,
-   "custodian_fee_text": null,
-   "manager": null,
-   "risk_class": null,
-   "beneficiaries": null,
-   "beneficiaries_month": null,
+   "mgmt_fee": 0.8,
+   "mgmt_fee_text": "0.80%",
+   "custodian_fee_text": "0.15%",
+   "manager": "陳易廷",
+   "risk_class": "中波動度",
+   "beneficiaries": 5674,
+   "beneficiaries_month": "2026-11",
    "stats": null,
    "holdings_top": [
     {
@@ -55076,8 +55171,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": null,
-   "beneficiaries_source": null,
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00706L",
    "expense": null,
    "product": {
     "asset_class": "期貨",
@@ -55294,13 +55390,13 @@
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": null,
-   "custodian_fee_text": null,
-   "manager": null,
-   "risk_class": null,
-   "beneficiaries": null,
-   "beneficiaries_month": null,
+   "mgmt_fee": 0.8,
+   "mgmt_fee_text": "0.80%",
+   "custodian_fee_text": "0.15%",
+   "manager": "黃議玄",
+   "risk_class": "中波動度",
+   "beneficiaries": 22,
+   "beneficiaries_month": "2026-11",
    "stats": null,
    "holdings_top": [
     {
@@ -55316,8 +55412,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": null,
-   "beneficiaries_source": null,
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00707R",
    "expense": null,
    "product": {
     "asset_class": "期貨",
@@ -55513,13 +55610,13 @@
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": null,
-   "custodian_fee_text": null,
-   "manager": null,
-   "risk_class": null,
-   "beneficiaries": null,
-   "beneficiaries_month": null,
+   "mgmt_fee": 1.0,
+   "mgmt_fee_text": "1.00%",
+   "custodian_fee_text": "0.15%",
+   "manager": "潘昶安",
+   "risk_class": "高波動度",
+   "beneficiaries": 18932,
+   "beneficiaries_month": "2026-11",
    "stats": null,
    "holdings_top": [
     {
@@ -55535,8 +55632,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": null,
-   "beneficiaries_source": null,
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00708L",
    "expense": null,
    "product": {
     "asset_class": "期貨",
@@ -57784,18 +57882,26 @@
    "index_name": "臺灣指數公司特選高股息低波動指數",
    "listed_date": "2017-09-27",
    "source_time": "20261224 13:31:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00713",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新台幣20億元(含)以下時，按每年0.45%計算，本基金淨資產價值逾新台幣20億元(不含)且為新台幣50億元(含)以下，按每年0.35%計算，本基金淨資產價值逾新台幣50億元(不含)以上，按每年0.3%逐日累計計算。",
+   "mgmt_fee_text": "20億(含)以下：0.45%\n逾20億(不含)-50億(含)以下：0.35%\n逾50億(不含)：0.30%",
    "custodian_fee_text": "0.035%",
    "manager": "邱鉦淵",
    "risk_class": "RR4",
    "beneficiaries": 280653,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 4.1685,
+    "pe": 14.947,
+    "pb": 2.0465,
+    "roe": 15.521,
+    "beta": 0.2459,
+    "volatility": 13.4887
+   },
    "holdings_top": [
     {
      "asset_code": "3045",
@@ -57891,8 +57997,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": 0.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00713",
    "expense": {
     "year": 2025,
     "mgmt": 0.3,
@@ -57972,7 +58079,6 @@
     "net": -5.03,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -58024,7 +58130,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00713",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -58093,7 +58199,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00713",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -59620,16 +59726,16 @@
    "fee": 0.17,
    "aum": 95.49,
    "units": 296014000.0,
-   "index_name": null,
-   "listed_date": null,
+   "index_name": "ICE美國政府1-3年期債券指數",
+   "listed_date": "2018-02-01",
    "source_time": "20261224 17:00:00",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新台幣30億元(含)以下時，按每年0.12%計算;逾新台幣30億元(不含)且為新台幣50億元(含)以下時，按每年0.08%計算;逾新台幣50億元(不含)時，按每年0.07%計算",
-   "custodian_fee_text": "本基金淨資產價值於新台幣30億元(含)以下時，按每年0.10%計算;逾新台幣30億元(不含)且為新台幣200億元(含)以下時，按每年0.06%計算;逾新台幣200億元(不含)時，按每年0.04%計算",
+   "mgmt_fee_text": "30億以下(含)：0.12%\n30億~50億(含)：0.08%\n50億以上：0.07%",
+   "custodian_fee_text": "30億以下(含)：0.10%\n30億~200億(含)：0.06%\n200億以上：0.04%",
    "manager": "李怡婷",
    "risk_class": "RR2",
    "beneficiaries": 14484,
@@ -59730,8 +59836,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00719B",
    "expense": {
     "year": 2025,
     "mgmt": 0.07,
@@ -59811,7 +59918,6 @@
     "net": -8.33,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -60130,16 +60236,16 @@
    "fee": 0.39,
    "aum": 1299.38,
    "units": 4028109000.0,
-   "index_name": null,
-   "listed_date": null,
+   "index_name": "彭博美國 20+ 年期 BBB 公 司債流動性指數",
+   "listed_date": "2018-02-01",
    "source_time": "20261224 17:00:00",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.40%之比率計算; 基金淨資產價值逾新臺幣30億元(不含)時，按每年0.30%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.14%之比率計算; 本基金淨資產價值逾新臺幣30億元（不含）且為新臺幣200億元（含）以下時，按每年0.10%之比率計算;本基金淨資產價值逾新臺幣200億元(不含)且為新臺幣500億元（含）以下時，按每年0.06%之比率計算;本基金淨資產價值逾新臺幣500億元(不含)時，按每年0.05%之比率計算。",
+   "mgmt_fee_text": "30億以下(含)：0.40%\n30億以上：0.30%",
+   "custodian_fee_text": "30億(含)以下:0.14% ;\n30 - 200 億(含):0.10%;\n200-500億(含):0.06%;\n500億以上: 0.05%",
    "manager": "周宜縉",
    "risk_class": "RR2",
    "beneficiaries": 75941,
@@ -60240,8 +60346,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00720B",
    "expense": {
     "year": 2025,
     "mgmt": 0.3,
@@ -60321,7 +60428,6 @@
     "net": -32.14,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -63992,7 +64098,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00730",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -64061,7 +64167,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00730",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -64584,7 +64690,7 @@
       "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF08&qDate=2026%2F12%2F24",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -64653,7 +64759,7 @@
         "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF08&qDate=2026%2F12%2F24",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -65176,7 +65282,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00733",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -65245,7 +65351,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00733",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -67110,13 +67216,13 @@
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": null,
-   "custodian_fee_text": null,
-   "manager": null,
-   "risk_class": null,
-   "beneficiaries": null,
-   "beneficiaries_month": null,
+   "mgmt_fee": 1.0,
+   "mgmt_fee_text": "1.00%",
+   "custodian_fee_text": "0.15%",
+   "manager": "潘昶安",
+   "risk_class": "高波動度",
+   "beneficiaries": 32587,
+   "beneficiaries_month": "2026-11",
    "stats": null,
    "holdings_top": [
     {
@@ -67132,8 +67238,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": null,
-   "beneficiaries_source": null,
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00738U",
    "expense": null,
    "product": {
     "asset_class": "期貨",
@@ -67351,13 +67458,21 @@
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "(1)基金淨資產於新台幣壹佰伍十億元(含)以下，按每年0.7%計算；(2)基金淨資產逾新台幣壹佰伍十億元(不含)且為新台幣貳佰億元(含)以下，按每年0.6%計算，(3)基金淨資產價值逾新台幣貳佰億元(不含)，按每年0.5%計算",
-   "custodian_fee_text": "按本基金淨資產價值每年0.1%",
+   "mgmt_fee_text": "150億以下(含)：0.70%\n150億以上~200億(含)：0.60%\n200億以上:0.50%",
+   "custodian_fee_text": "0.10%",
    "manager": "李舒禾",
    "risk_class": "RR5",
    "beneficiaries": 1998,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 2.3911,
+    "pe": 14.4088,
+    "pb": 1.6595,
+    "roe": 15.7033,
+    "beta": 1.0708,
+    "volatility": 16.708
+   },
    "holdings_top": [
     {
      "asset_code": "600519 CH",
@@ -67453,8 +67568,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00739",
    "expense": {
     "year": 2025,
     "mgmt": 0.7,
@@ -67534,7 +67650,6 @@
     "net": 0.0,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -69384,15 +69499,15 @@
    "aum": 291.8,
    "units": 958000000.0,
    "index_name": null,
-   "listed_date": null,
+   "listed_date": "2018-09-20",
    "source_time": "20261224 17:00:02",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "凱基投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣40億元(含)以下時，按每年0.40%之比率計算; 基金淨資產價值於超過新臺幣40億元，且於新臺幣100億元(含)以下時，按每年0.35%之比率計算; 基金淨資產價值於超過新臺幣100億元，且於新臺幣200億元(含)以下時，按每年0.25%之比率計算; 基金淨資產價值逾新臺幣200億元以上時，按每年0.20%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣40億元(含)以下時，按每年0.16%之比率計算;基金淨資產價值於超過新臺幣40億元，且於新臺幣200億元(含)以下時，按每年0.10%之比率計算;基金淨資產價值於超過新臺幣200億元，且於新臺幣400億元(含)以下時，按每年0.08%之比率計算；基金淨資產價值超過新臺幣400億元以上時，按每年0.06%之比率計算。",
+   "mgmt_fee_text": "40億以下(含) : 0.40%;40億元~100億(含) : 0.35%;100億元~200億(含) : 0.25%;200億以上 : 0.20%",
+   "custodian_fee_text": "40億以下(含) : 0.16%;40億元~200億(含) : 0.10%;200億元~400億(含) : 0.08%;400億以上 : 0.06%",
    "manager": "劉書銘",
    "risk_class": "RR3",
    "beneficiaries": 210,
@@ -69493,7 +69608,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-22",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -69747,15 +69862,15 @@
    "aum": 51.1,
    "units": 162000000.0,
    "index_name": null,
-   "listed_date": null,
+   "listed_date": "2018-09-20",
    "source_time": "20261224 17:00:02",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "凱基投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣40億元(含)以下時，按每年0.40%之比率計算; 基金淨資產價值逾新臺幣40億元以上時，按每年0.20%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣40億元(含)以下時，按每年0.16%之比率計算;基金淨資產價值於超過新臺幣40億元，且於新臺幣200億元(含)以下時，按每年0.10%之比率計算; 基金淨資產價值超過新臺幣200億元以上時，按每年0.06%之比率計算。",
+   "mgmt_fee_text": "40億以下(含) : 0.40%; 40億以上 : 0.20%",
+   "custodian_fee_text": "40億以下(含) : 0.16%; 40億以上~200億(含)以下 : 0.10%; 200億以上 : 0.06%",
    "manager": "王韻茹",
    "risk_class": "RR2",
    "beneficiaries": 78,
@@ -69856,7 +69971,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-22",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -70158,16 +70273,16 @@
    "fee": 0.25,
    "aum": 1542.61,
    "units": 5062603000.0,
-   "index_name": null,
-   "listed_date": null,
+   "index_name": "彭博美國 20+ 年期 AAA-A 公司債流動性指數",
+   "listed_date": "2018-10-03",
    "source_time": "20261224 17:00:00",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣參拾億元(含)以下時，按每年百分之零點肆零(0.40%)之比率計算；本基金淨資產價值於超過新臺幣參拾億元（不含）且為新臺幣壹佰億元（含）以下時，按每年百分之零點參零(0.30%)之比率計算；本基金淨資產價值於超過新臺幣壹佰億元（不含）且為新臺幣貳佰億元（含）以下時，按每年百分之零點貳伍(0.25%)之比率計算；本基金淨資產價值於超過新臺幣貳佰億元（不含）且為新臺幣參佰億元（含）以下時，按每年百分之零點貳零(0.20%)之比率計算；本基金淨資產價值於超過新臺幣參佰億元時，按每年百分之零點壹捌(0.18%)之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣貳佰億元(含)以下時，按每年百分之零點壹零(0.10%)之比率計算；本基金淨資產價值於超過新臺幣貳佰億元且為新臺幣伍佰億元（含）以下時，按每年百分之零點零陸(0.06%)之比率計算；本基金淨資產價值於超過新臺幣伍佰億元時，按每年百分之零點零伍(0.05%)之比率計算。",
+   "mgmt_fee_text": "30億以下(含)：0.40%\n30億以上(不含)，100億以下(含)：0.30%\n100億以上(不含)，200億以下(含)：0.25%\n200億以上(不含)，300億以下(含)：0.20%\n300億以上：0.18%",
+   "custodian_fee_text": "200億以下(含)：0.10%\n200億以上~500億(含)：0.06%\n500億以上:0.05%",
    "manager": "陳柏彰",
    "risk_class": "RR2",
    "beneficiaries": 65742,
@@ -70268,8 +70383,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00751B",
    "expense": {
     "year": 2025,
     "mgmt": 0.18,
@@ -70349,7 +70465,6 @@
     "net": -15.65,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -75304,13 +75419,21 @@
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": 0.9,
-   "mgmt_fee_text": "0.9%",
+   "mgmt_fee_text": "0.90%",
    "custodian_fee_text": "0.26%",
    "manager": "方雅婷",
    "risk_class": "RR4",
    "beneficiaries": 22844,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 0.4854,
+    "pe": 17.2393,
+    "pb": 6.3415,
+    "roe": 20.6093,
+    "beta": 1.4509,
+    "volatility": 34.3824
+   },
    "holdings_top": [
     {
      "asset_code": "NVDA UQ",
@@ -75406,8 +75529,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00762",
    "expense": {
     "year": 2025,
     "mgmt": 0.9,
@@ -75482,7 +75606,6 @@
     "net": 0.0,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -77570,8 +77693,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00771",
    "expense": {
     "year": 2025,
     "mgmt": 0.55,
@@ -77651,7 +77775,6 @@
     "net": 0.0,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -79040,15 +79163,15 @@
    "aum": 681.99,
    "units": 2155650000.0,
    "index_name": null,
-   "listed_date": null,
+   "listed_date": "2019-02-14",
    "source_time": "20261224 17:00:02",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "凱基投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣40億元(含)以下時，按每年0.40%之比率計算; 基金淨資產價值於超過新臺幣40億元，且於新臺幣100億元(含)以下時，按每年0.25%之比率計算; 基金淨資產價值於超過新臺幣100億元，且於新臺幣300億元(含)以下時，按每年0.20%之比率計算; 基金淨資產價值逾新臺幣300億元以上時，按每年0.18%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣40億元(含)以下時，按每年0.16%之比率計算;基金淨資產價值於超過新臺幣40億元，且於新臺幣200億元(含)以下時，按每年0.10%之比率計算; 基金淨資產價值超過新臺幣200億元以上時，按每年0.05%之比率計算。",
+   "mgmt_fee_text": "40億元(含)以下：0.40％; 40億元~100億(含)：0.25%; 100億元~300億(含)：0.20% 300億元以上：0.18%",
+   "custodian_fee_text": "40億元(含)以下：0.16%; 40億元~200億(含)：0.10%; 200億元以上：0.05%",
    "manager": "李暢",
    "risk_class": "RR2",
    "beneficiaries": 216,
@@ -79149,7 +79272,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-22",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -79452,15 +79575,15 @@
    "aum": 508.08,
    "units": 1522650000.0,
    "index_name": null,
-   "listed_date": null,
+   "listed_date": "2019-02-14",
    "source_time": "20261224 17:00:02",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "凱基投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣40億元(含)以下時，按每年0.40%之比率計算;基金淨資產價值於超過新臺幣40億元，且於新臺幣100億元(含)以下時，按每年0.25%之比率計算; 基金淨資產價值超過新臺幣100億元以上時，按每年0.20%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣40億元(含)以下時，按每年0.16%之比率計算;基金淨資產價值於超過新臺幣40億元，且於新臺幣200億元(含)以下時，按每年0.10%之比率計算; 基金淨資產價值超過新臺幣200億元以上時，按每年0.05%之比率計算。",
+   "mgmt_fee_text": "40億元(含)以下：0.40％; 40億元~100億(含)：0.25%; 100億元以上：0.20%;",
+   "custodian_fee_text": "40億元(含)以下：0.16%; 40億元~200億(含)：0.10%; 200億元以上：0.05%",
    "manager": "王韻茹",
    "risk_class": "RR2",
    "beneficiaries": 194,
@@ -79561,7 +79684,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-22",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -79864,15 +79987,15 @@
    "aum": 333.79,
    "units": 1214650000.0,
    "index_name": null,
-   "listed_date": null,
+   "listed_date": "2019-02-14",
    "source_time": "20261224 17:00:02",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "凱基投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣500億元(含)以下時，按每年0.08%之比率計算; 基金淨資產價值於新臺幣500億元以上時，按每年0.06%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.07%之比率計算;基金淨資產價值於新臺幣30億元以上至新臺幣200億元(含)時，按每年0.06%之比率計算; 基金淨資產價值於新臺幣200億元以上至新臺幣500億元(含)時，按每年0.05%之比率計算;基金淨資產價值於新臺幣500億元以上時，按每年0.04%之比率計算。",
+   "mgmt_fee_text": "500億元(含)以下：0.08%;500億元以上：0.06%",
+   "custodian_fee_text": "30億元(含)以下：0.07%30億元~200億(含)：0.06%;200億元~500億元(含)：0.05%;500億元以上：0.04%",
    "manager": "劉書銘",
    "risk_class": "RR2",
    "beneficiaries": 613,
@@ -79973,7 +80096,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-22",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -81700,7 +81823,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00783",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -81769,7 +81892,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00783",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -82559,16 +82682,16 @@
    "fee": 0.47,
    "aum": 5.81,
    "units": 18066000.0,
-   "index_name": null,
-   "listed_date": null,
+   "index_name": "富時世界美元計價10年期以上投資級銀行債券指數",
+   "listed_date": "2019-04-02",
    "source_time": "20261224 17:00:00",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.30%之比率計算;本基金淨資產價值逾新臺幣30億元(不含)時，按每年0.20%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.10%之比率計算;本基金淨資產價值逾新臺幣30億元(不含)時，按每年0.06%之比率計算。",
+   "mgmt_fee_text": "30億以下(含)：0.30%\n30億以上：0.20%",
+   "custodian_fee_text": "30億以下(含)：0.10%\n30億以上：0.06%",
    "manager": "李怡婷",
    "risk_class": "RR2",
    "beneficiaries": 1241,
@@ -82669,8 +82792,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00786B",
    "expense": {
     "year": 2025,
     "mgmt": 0.3,
@@ -82750,7 +82874,6 @@
     "net": -0.16,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -83069,16 +83192,16 @@
    "fee": 0.53,
    "aum": 3.46,
    "units": 10806000.0,
-   "index_name": null,
-   "listed_date": null,
+   "index_name": "富時世界美元計價10年期以上投資級醫療保健債券指數",
+   "listed_date": "2019-04-02",
    "source_time": "20261224 17:00:00",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新台幣30億元(含)以下時，按每年0.30%計算;逾新台幣30億元(不含)時，按每年0.20%計算",
-   "custodian_fee_text": "本基金淨資產價值於新台幣30億元(含)以下時，按每年0.10%計算;逾新台幣30億元(不含)，按每年0.06%計算;逾新台幣50億元(不含)時，按每年0.06%計算",
+   "mgmt_fee_text": "30億以下(含)：0.30%\n30億以上：0.20%",
+   "custodian_fee_text": "30億以下(含)：0.10%\n30億以上：0.06%",
    "manager": "陳柏彰",
    "risk_class": "RR2",
    "beneficiaries": 980,
@@ -83179,8 +83302,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00787B",
    "expense": {
     "year": 2025,
     "mgmt": 0.3,
@@ -83260,7 +83384,6 @@
     "net": 0.0,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -83579,16 +83702,16 @@
    "fee": 0.48,
    "aum": 6.17,
    "units": 20706000.0,
-   "index_name": null,
-   "listed_date": null,
+   "index_name": "富時世界美元計價10年期以上投資級公共事業電能債券指數",
+   "listed_date": "2019-04-02",
    "source_time": "20261224 17:00:00",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.30%之比率計算;本基金淨資產價值逾新臺幣30億元(不含)時，按每年0.20%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.10%之比率計算;本基金淨資產價值逾新臺幣30億元(不含)時，按每年0.06%之比率計算。",
+   "mgmt_fee_text": "30億以下(含)：0.30%\n30億以上：0.20%",
+   "custodian_fee_text": "30億以下(含)：0.10%\n30億以上：0.06%",
    "manager": "李怡婷",
    "risk_class": "RR2",
    "beneficiaries": 1412,
@@ -83689,8 +83812,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00788B",
    "expense": {
     "year": 2025,
     "mgmt": 0.3,
@@ -83770,7 +83894,6 @@
     "net": -0.3,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -87501,15 +87624,15 @@
    "aum": 17.28,
    "units": 59431000.0,
    "index_name": null,
-   "listed_date": null,
+   "listed_date": "2019-06-10",
    "source_time": "20261224 17:00:02",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "凱基投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.40%之比率計算;基金淨資產價值於超過新臺幣30億元，且於新臺幣200億元(含)以下時，按每年0.25%之比率計算; 基金淨資產價值超過新臺幣200億元以上時，按每年0.20%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.16%之比率計算;基金淨資產價值於超過新臺幣30億元，且於新臺幣200億元(含)以下時，按每年0.10%之比率計算; 基金淨資產價值超過新臺幣200億元以上時，按每年0.06%之比率計算。",
+   "mgmt_fee_text": "30億(含)以下: 0.40%;30億~200億(含): 0.25%;200億以上: 0.20%",
+   "custodian_fee_text": "30億(含)以下: 0.16%;30億~200億(含): 0.10%;200億以上: 0.06%",
    "manager": "李暢",
    "risk_class": "RR2",
    "beneficiaries": 90,
@@ -87610,7 +87733,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-22",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -87913,15 +88036,15 @@
    "aum": 19.52,
    "units": 70440000.0,
    "index_name": null,
-   "listed_date": null,
+   "listed_date": "2019-06-10",
    "source_time": "20261224 17:00:02",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "凱基投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.40%之比率計算;基金淨資產價值於超過新臺幣30億元，且於新臺幣200億元(含)以下時，按每年0.25%之比率計算; 基金淨資產價值超過新臺幣200億元以上時，按每年0.20%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.16%之比率計算;基金淨資產價值於超過新臺幣30億元，且於新臺幣200億元(含)以下時，按每年0.10%之比率計算; 基金淨資產價值超過新臺幣200億元以上時，按每年0.06%之比率計算。",
+   "mgmt_fee_text": "30億(含)以下: 0.40%;30億~200億(含): 0.25%;200億以上: 0.20%",
+   "custodian_fee_text": "30億(含)以下: 0.16%;30億~200億(含): 0.10%;200億以上: 0.06%",
    "manager": "張意聆",
    "risk_class": "RR2",
    "beneficiaries": 122,
@@ -88022,7 +88145,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-22",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -91012,18 +91135,26 @@
    "index_name": "臺灣永續指數",
    "listed_date": "2019-08-23",
    "source_time": "20261224 13:31:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00850",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新台幣20億元(含)以下時，按每年0.45%計算，本基金淨資產價值逾新台幣20億元(不含)且為新台幣50億元(含)以下，按每年0.35%計算，本基金淨資產價值逾新台幣50億元(不含)以上時，按每年0.30%逐日累計計算",
+   "mgmt_fee_text": "20億以下(含): 0.45%\n超過20億~50億(含): 0.35%\n超過50億: 0.30%",
    "custodian_fee_text": "0.035%",
    "manager": "邱鉦淵",
    "risk_class": "RR4",
    "beneficiaries": 83365,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 1.8199,
+    "pe": 20.0415,
+    "pb": 3.5482,
+    "roe": 23.8511,
+    "beta": 1.0548,
+    "volatility": 33.2551
+   },
    "holdings_top": [
     {
      "asset_code": "2330",
@@ -91119,8 +91250,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": 0.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00850",
    "expense": {
     "year": 2025,
     "mgmt": 0.3,
@@ -91200,7 +91332,6 @@
     "net": 6.0,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -91252,7 +91383,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00850",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -91321,7 +91452,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00850",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -94855,7 +94986,15 @@
    "risk_class": "RR4",
    "beneficiaries": 17616,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 1.3354,
+    "pe": 21.1138,
+    "pb": 5.2961,
+    "roe": 25.3508,
+    "beta": 1.1529,
+    "volatility": 27.2856
+   },
    "holdings_top": [
     {
      "asset_code": "AVGO UQ",
@@ -94951,8 +95090,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00861",
    "expense": {
     "year": 2025,
     "mgmt": 0.9,
@@ -95027,7 +95167,6 @@
     "net": -0.34,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -97385,16 +97524,16 @@
    "fee": 0.33,
    "aum": 153.05,
    "units": 564151000.0,
-   "index_name": null,
-   "listed_date": null,
+   "index_name": "ICE 新興市場15年期以上美元主權債券指數",
+   "listed_date": "2020-01-09",
    "source_time": "20261224 17:00:00",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.30%之比率計算;本基金淨資產價值逾新臺幣30億元(不含)時，按每年0.20%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.16%之比率計算;本基金淨資產價值逾新臺幣30億元(不含)且為新台幣200億元(含)以下，按每年0.10%之比率計算;本基金淨資產價值逾新台幣200億元(不含)時，按每年0.06之比率計算。",
+   "mgmt_fee_text": "30億以下(含)：0.30%\n30億以上：0.20%",
+   "custodian_fee_text": "30億以下(含)：0.16%\n30億以上(不含)，200億下(含):0.10%\n200億以上：0.06%",
    "manager": "周宜縉",
    "risk_class": "RR3",
    "beneficiaries": 318,
@@ -97495,8 +97634,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00870B",
    "expense": {
     "year": 2025,
     "mgmt": 0.2,
@@ -97555,7 +97695,6 @@
     "net": 0.0,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -98294,7 +98433,15 @@
    "risk_class": "RR4",
    "beneficiaries": 21040,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 0.998,
+    "pe": 29.275,
+    "pb": 6.4538,
+    "roe": 25.4985,
+    "beta": 0.7467,
+    "volatility": 36.9684
+   },
    "holdings_top": [
     {
      "asset_code": "AVGO UQ",
@@ -98390,8 +98537,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00876",
    "expense": {
     "year": 2025,
     "mgmt": 0.9,
@@ -98466,7 +98614,6 @@
     "net": 0.07,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -98974,7 +99121,7 @@
       "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF19&qDate=2026%2F12%2F24",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -99043,7 +99190,7 @@
         "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF19&qDate=2026%2F12%2F24",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -101160,7 +101307,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00885",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -101229,7 +101376,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00885",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -102541,15 +102688,15 @@
    "aum": 5.54,
    "units": 17764000.0,
    "index_name": null,
-   "listed_date": null,
+   "listed_date": "2021-05-10",
    "source_time": "20261224 17:00:02",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "凱基投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.32%之比率計算; 基金淨資產價值於超過新臺幣30億元，且於新臺幣200億元(含)以下時，按每年0.30%之比率計算; 基金淨資產價值逾新臺幣200億元以上時，按每年0.25%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.11%之比率計算; 基金淨資產價值於超過新臺幣30億元，且於新臺幣200億元(含)以下時，按每年0.09%之比率計算; 基金淨資產價值逾新臺幣200億元以上時，按每年0.08%之比率計算。",
+   "mgmt_fee_text": "30億(含)以下：0.32%；30億~200億(含)：0.30%；超過200億：0.25%",
+   "custodian_fee_text": "30億(含)以下：0.11%；30億~200億(含)：0.09%；超過200億：0.08%",
    "manager": "劉書銘",
    "risk_class": "RR2",
    "beneficiaries": 686,
@@ -102650,7 +102797,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-22",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -103146,7 +103293,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -103215,7 +103362,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -103738,7 +103885,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00892",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -103807,7 +103954,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00892",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -104737,7 +104884,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -104806,7 +104953,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -105834,7 +105981,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -105903,7 +106050,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -107676,7 +107823,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00900",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -107745,7 +107892,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00900",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -112204,7 +112351,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -112273,7 +112420,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -112899,13 +113046,13 @@
    "index_name": "臺灣指數公司特選臺灣上市上櫃多因子優選高股息30指數",
    "listed_date": "2022-08-09",
    "source_time": "20261224 17:00:02",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "凱基投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J015",
    "aum_source": "凱基投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣50億元(含)以下時，按每年0.30%之比率計算; 基金淨資產價值於超過新臺幣50億元時，按每年0.25%之比率計算。",
-   "custodian_fee_text": "按本基金淨資產價值每年0.035%之比率計算。",
+   "mgmt_fee_text": "50億(含)以下：0.30% 超過50億：0.25%",
+   "custodian_fee_text": "0.035%",
    "manager": "李郁馨",
    "risk_class": "RR4",
    "beneficiaries": 70897,
@@ -113006,7 +113153,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -114669,7 +114816,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/195/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -114738,7 +114885,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/195/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -116526,7 +116673,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/365/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -116595,7 +116742,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/365/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -117387,9 +117534,9 @@
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "凱基投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": "按本基金淨資產價值每年0.65%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣50億元(含)以下時，按每年0.18%之比率計算;基金淨資產價值於超過新臺幣50億元至新臺幣100億元(含)時，按每年0.16%之比率計算;基金淨資產價值於超過新臺幣100億元，按每年0.14%之比率計算。",
+   "mgmt_fee": 0.65,
+   "mgmt_fee_text": "0.65%",
+   "custodian_fee_text": "規模50億元(含)以下:0.18% 規模50億元～100億元(含):0.16% 規模100億元以上:0.14%",
    "manager": "李郁馨",
    "risk_class": "RR4",
    "beneficiaries": 9193,
@@ -117490,7 +117637,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-22",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -117986,7 +118133,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/366/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -118055,7 +118202,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/366/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -118578,7 +118725,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -118647,7 +118794,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -119170,7 +119317,7 @@
       "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF21&qDate=2026%2F12%2F24",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -119239,7 +119386,7 @@
         "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF21&qDate=2026%2F12%2F24",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -121370,7 +121517,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -121439,7 +121586,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -121962,7 +122109,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00935&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -122031,7 +122178,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00935&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -123167,13 +123314,13 @@
    "index_name": "臺灣指數公司特選臺灣上市上櫃優選多因子30指數",
    "listed_date": "2024-10-23",
    "source_time": "20261224 17:00:02",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "凱基投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J017",
    "aum_source": "凱基投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣50億元(含)以下時，按每年0.35%之比率計算; 基金淨資產價值於超過新臺幣50億元時，按每年0.30%之比率計算。",
-   "custodian_fee_text": "按本基金淨資產價值每年0.035%之比率計算。",
+   "mgmt_fee_text": "規模50億元(含)以下:0.35% 規模50億元以上:0.30%",
+   "custodian_fee_text": "0.035%",
    "manager": "李郁馨",
    "risk_class": "RR4",
    "beneficiaries": 10291,
@@ -123274,7 +123421,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -123775,7 +123922,7 @@
       "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=46YTW",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -123844,7 +123991,7 @@
         "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=46YTW",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -124127,18 +124274,26 @@
    "index_name": "臺灣指數公司特選臺灣價值高息指數",
    "listed_date": "2024-04-01",
    "source_time": "20261224 13:31:00",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "元大投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00940",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值每年0.30％",
-   "custodian_fee_text": "本基金淨資產價值每年0.03％",
+   "mgmt_fee": 0.3,
+   "mgmt_fee_text": "0.30%",
+   "custodian_fee_text": "0.03%",
    "manager": "邱鉦淵",
    "risk_class": "RR4",
    "beneficiaries": 311043,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 3.8427,
+    "pe": 11.2672,
+    "pb": 1.9662,
+    "roe": 19.7111,
+    "beta": 0.5912,
+    "volatility": 21.7954
+   },
    "holdings_top": [
     {
      "asset_code": "2451",
@@ -124234,8 +124389,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-24",
    "units_change": -2000000.0,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00940",
    "expense": {
     "year": 2025,
     "mgmt": 0.3,
@@ -124320,7 +124476,6 @@
     "net": -4.09,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -124372,7 +124527,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00940",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-24T17:06:37+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -124441,7 +124596,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00940",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-24T17:06:37+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -126012,7 +126167,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00944&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -126081,7 +126236,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00944&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -126369,8 +126524,8 @@
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "凱基投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.40%之比率計算;基金淨資產價值於超過新臺幣30億元時，按每年0.30%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.16%之比率計算;基金淨資產價值於超過新臺幣30億元，且於新臺幣100億元(含)以下時，按每年0.10%之比率計算; 基金淨資產價值超過新臺幣100億元以上時，按每年0.06%之比率計算。",
+   "mgmt_fee_text": "規模30億元(含)以下時，0.4% 規模30億元以上時，0.3%",
+   "custodian_fee_text": "規模 30億元(含)以下時，0.16% 規模 30億元～100億元(含)時，0.10% 規模 100億元以上時，0.06%",
    "manager": "王韻茹",
    "risk_class": "RR3",
    "beneficiaries": 17779,
@@ -126471,7 +126626,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-22",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -126972,7 +127127,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/388/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -127041,7 +127196,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/388/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -128270,7 +128425,7 @@
       "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF22&qDate=2026%2F12%2F24",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -128339,7 +128494,7 @@
         "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF22&qDate=2026%2F12%2F24",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -128620,15 +128775,15 @@
    "aum": 578.05,
    "units": 4165809000.0,
    "index_name": null,
-   "listed_date": null,
+   "listed_date": "2024-07-09",
    "source_time": "20261224 17:00:02",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "凱基投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值於新臺幣100億元(含)以下時，按每年0.30%之比率計算; 基金淨資產價值於超過新臺幣100億元，且於新臺幣200億元(含)以下時，按每年0.28%之比率計算; 基金淨資產價值於超過新臺幣200億元，且於新臺幣300億元(含)以下時，按每年0.25%之比率計算; 基金淨資產價值逾新臺幣300億元以上時，按每年0.20%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣30億元(含)以下時，按每年0.10%之比率計算; 基金淨資產價值於超過新臺幣30億元，且於新臺幣200億元(含)以下時，按每年0.08%之比率計算; 基金淨資產價值於超過新臺幣200億元，且於新臺幣300億元(含)以下時，按每年0.06%之比率計算; 基金淨資產價值逾新臺幣300億元以上時，按每年0.05%之比率計算。",
+   "mgmt_fee_text": "100億元以下：0.30％; 100億元~200億(含)：0.28%; 200億元~300億(含)：0.25%; 300億元以上：0.20%",
+   "custodian_fee_text": "30億元(含)以下：0.10%; 30億元~200億(含)：0.08%; 200億元~300億(含)：0.06%; 300億元以上：0.05%",
    "manager": "李暢",
    "risk_class": "RR2",
    "beneficiaries": 11388,
@@ -128729,7 +128884,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-22",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -129333,13 +129488,13 @@
    "index_name": "臺灣指數公司特選臺灣上市上櫃FactSet優選AI 50指數",
    "listed_date": "2024-09-05",
    "source_time": "20261224 17:00:02",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "凱基投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J020",
    "aum_source": "凱基投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": "按本基金淨資產價值每年0.4%之比率計算",
-   "custodian_fee_text": "按本基金淨資產價值每年0.035%之比率計算。",
+   "mgmt_fee": 0.4,
+   "mgmt_fee_text": "0.4%",
+   "custodian_fee_text": "0.035%",
    "manager": "莊禮菡",
    "risk_class": "RR5",
    "beneficiaries": 23424,
@@ -129440,7 +129595,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -134464,13 +134619,21 @@
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": 0.9,
-   "mgmt_fee_text": "0.90%",
-   "custodian_fee_text": "(一)本基金淨資產價值於新臺幣伍拾億元(含)以下時，按每年百分之零點壹陸(0.16%)之比率計算；(二)本基金淨資產價值逾新臺幣伍拾億元(不含)時，按每年百分之零點壹肆(0.14%)之比率計算。",
+   "mgmt_fee_text": "0.9%",
+   "custodian_fee_text": "50億元(含)以下：0.16%\n超過50億元(不含): 0.14%",
    "manager": "李政剛",
    "risk_class": "RR4",
    "beneficiaries": 32814,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 0.9765,
+    "pe": 24.6641,
+    "pb": 4.6665,
+    "roe": 22.6151,
+    "beta": 0.7217,
+    "volatility": 20.7786
+   },
    "holdings_top": [
     {
      "asset_code": "6701 JT",
@@ -134566,8 +134729,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00965",
    "expense": {
     "year": 2025,
     "mgmt": 0.9,
@@ -134642,7 +134806,6 @@
     "net": -8.24,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -135476,16 +135639,16 @@
    "fee": 0.17,
    "aum": 14.95,
    "units": 164907000.0,
-   "index_name": null,
-   "listed_date": null,
+   "index_name": "彭博優息10年期以上美國政府債券指數",
+   "listed_date": "2024-12-09",
    "source_time": "20261224 17:00:00",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值每年百分之零點零八(0.08%)之比率，逐日累計計算",
-   "custodian_fee_text": "本基金淨資產價值每年百分之零點零四(0.04%)之比率，逐日累計計算",
+   "mgmt_fee": 0.08,
+   "mgmt_fee_text": "0.08%",
+   "custodian_fee_text": "0.04%",
    "manager": "李怡婷",
    "risk_class": "RR2",
    "beneficiaries": 2552,
@@ -135586,8 +135749,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00967B",
    "expense": {
     "year": 2025,
     "mgmt": 0.08,
@@ -135667,7 +135831,6 @@
     "net": -0.69,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -135986,16 +136149,16 @@
    "fee": 0.27,
    "aum": 72.97,
    "units": 807511000.0,
-   "index_name": null,
-   "listed_date": null,
+   "index_name": "ICE優息10年期以上已開發市場投資級美元公司債券指數",
+   "listed_date": "2024-12-09",
    "source_time": "20261224 17:00:00",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": "按每年0.18%計算",
-   "custodian_fee_text": "按每年0.05%計算",
+   "mgmt_fee": 0.18,
+   "mgmt_fee_text": "0.18%",
+   "custodian_fee_text": "0.05%",
    "manager": "陳柏彰",
    "risk_class": "RR2",
    "beneficiaries": 7778,
@@ -136096,8 +136259,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00968B",
    "expense": {
     "year": 2025,
     "mgmt": 0.18,
@@ -136177,7 +136341,6 @@
     "net": -1.99,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -136496,16 +136659,16 @@
    "fee": 0.17,
    "aum": 7.21,
    "units": 88133000.0,
-   "index_name": null,
-   "listed_date": null,
+   "index_name": "彭博零息25年期以上美國政府債券指數",
+   "listed_date": "2024-12-09",
    "source_time": "20261224 17:00:00",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": "本基金淨資產價值每年百分之零點零八(0.08%)之比率，逐日累計計算。",
-   "custodian_fee_text": "本基金淨資產價值每年百分之零點零四(0.04%)之比率，逐日累計計算。",
+   "mgmt_fee": 0.08,
+   "mgmt_fee_text": "0.08%",
+   "custodian_fee_text": "0.04%",
    "manager": "周宜縉",
    "risk_class": "RR3",
    "beneficiaries": 1958,
@@ -136606,8 +136769,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00969B",
    "expense": {
     "year": 2025,
     "mgmt": 0.08,
@@ -136682,7 +136846,6 @@
     "net": -2.6,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -138101,7 +138264,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00972&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -138170,7 +138333,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00972&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -139491,7 +139654,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=009802",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -139560,7 +139723,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=009802",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -142100,7 +142263,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=009809",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -142169,7 +142332,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=009809",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -142685,7 +142848,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00980A&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -142754,7 +142917,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00980A&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -143729,15 +143892,15 @@
    "aum": 8.57,
    "units": 75918000.0,
    "index_name": null,
-   "listed_date": null,
+   "listed_date": "2025-08-15",
    "source_time": "20261224 17:00:02",
    "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "凱基投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": "按本基金淨資產價值每年0.80%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣50億元(含)以下時，按每年0.18%之比率計算;基金淨資產價值於超過新臺幣50億元至新臺幣100億元(含)時，按每年0.16%之比率計算;基金淨資產價值於超過新臺幣100億元，按每年0.14%之比率計算。",
+   "mgmt_fee": 0.8,
+   "mgmt_fee_text": "0.8%",
+   "custodian_fee_text": "規模50億元(含)以下：0.18% 規模超過50億元至100億元(含)：0.16% 規模超過100億元：0.14%",
    "manager": "張意聆",
    "risk_class": "RR4",
    "beneficiaries": 3062,
@@ -143838,7 +144001,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-22",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": null,
    "product": {
@@ -145072,7 +145235,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=009812&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -145141,7 +145304,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=009812&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -145436,10 +145599,10 @@
    "beneficiaries": 22130,
    "beneficiaries_month": "2026-11",
    "stats": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "div_yield": null,
-    "pe": 28.9,
-    "pb": 7.54,
+    "pe": 29.13,
+    "pb": 7.58,
     "roe": null,
     "beta": null,
     "volatility": null
@@ -146768,13 +146931,13 @@
    "index_name": "臺灣指數公司特選臺灣TOP 50指數",
    "listed_date": "2026-02-03",
    "source_time": "20261224 17:00:02",
-   "nav_source": "投信投顧公會（正式淨值）",
+   "nav_source": "凱基投信官網（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
+   "nav_source_url": "https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J023",
    "aum_source": "凱基投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": "按本基金淨資產價值每年0.07%之比率計算。",
-   "custodian_fee_text": "按本基金淨資產價值每年0.027%之比率計算。",
+   "mgmt_fee": 0.07,
+   "mgmt_fee_text": "0.07%",
+   "custodian_fee_text": "0.027%",
    "manager": "葉菀婷",
    "risk_class": "RR4",
    "beneficiaries": 1067870,
@@ -146875,7 +147038,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": null,
    "product": {
@@ -148358,7 +148521,7 @@
       "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=49YTW",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -148427,7 +148590,7 @@
         "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=49YTW",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -149643,9 +149806,9 @@
    "nav_date": "2026-12-24",
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "凱基投信官網",
-   "mgmt_fee": null,
-   "mgmt_fee_text": "按本基金淨資產價值每年0.60%之比率計算。",
-   "custodian_fee_text": "本基金淨資產價值於新臺幣50億元(含)以下時，按每年0.14%之比率計算;基金淨資產價值於超過新臺幣50億元至新臺幣100億元(含)時，按每年0.12%之比率計算;基金淨資產價值於超過新臺幣100億元，按每年0.10%之比率計算。",
+   "mgmt_fee": 0.6,
+   "mgmt_fee_text": "0.6%",
+   "custodian_fee_text": "規模50億元(含)以下：0.14% 規模超過50億元至100億元(含)：0.12% 規模超過100億元：0.10%",
    "manager": "張意聆",
    "risk_class": "RR3",
    "beneficiaries": 8704,
@@ -149746,7 +149909,7 @@
    "holdings_source": "凱基投信官網",
    "holdings_date": "2026-12-22",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
+   "fee_source": "凱基投信官網",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": null,
    "product": {
@@ -150000,13 +150163,21 @@
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "(一)本基金淨資產價值低於新臺幣壹佰億元(含)以下時，按每年百分之零點參零(0.30%)之比率計算。(二)本基金淨資產價值逾新臺幣壹佰億元（不含）且為新臺幣參佰億元（含）以下時，按每年百分之零點貳伍(0.25%)之比率計算。(三)本基金淨資產價值逾新臺幣參佰億元（不含）時，按每年百分之零點貳零(0.20%)之比率計算。",
-   "custodian_fee_text": "(一)本基金淨資產價值低於新臺幣伍拾億元(含)以下時，按每年百分之零點壹壹(0.11%)之比率計算。(二)本基金淨資產價值逾新臺幣伍拾億元（不含）且為新臺幣壹佰億元（含）以下時，按每年百分之零點壹零(0.10%)之比率計算。三)本基金淨資產價值逾新臺幣壹佰億元（不含）且為新臺幣貳佰億元（含）以下時，按每年百分之零點零捌(0.08%)之比率計算。(四)本基金淨資產價值逾新臺幣貳佰億元(不含)時，按每年百分之零點零陸(0.06%)之比率計算。",
+   "mgmt_fee_text": "100億元(含)以下：0.30%\n100億元(不含)以上 ~ 300億元(含)以下：0.25%\n超過300億元(不含)：0.20%",
+   "custodian_fee_text": "50億元(含)以下：0.11%\n50億元(不含)以上 ~ 100億元(含)以下：0.10%\n100億元(不含)以上 ~ 200億元(含)以下：0.08%\n超過200億元(不含)：0.06%",
    "manager": "方雅婷",
    "risk_class": "RR4",
    "beneficiaries": 32941,
    "beneficiaries_month": "2026-11",
-   "stats": null,
+   "stats": {
+    "date": "2026-11-30",
+    "div_yield": 0.4529,
+    "pe": 24.1542,
+    "pb": 7.9004,
+    "roe": 25.2744,
+    "beta": 1.25,
+    "volatility": 27.4374
+   },
    "holdings_top": [
     {
      "asset_code": "AMZN UQ",
@@ -150102,8 +150273,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/009820",
    "expense": null,
    "product": {
     "asset_class": "股票",
@@ -150171,7 +150343,6 @@
     "net": 0.22,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -152679,10 +152850,10 @@
    "beneficiaries": 62550,
    "beneficiaries_month": "2026-11",
    "stats": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "div_yield": null,
-    "pe": 23.17,
-    "pb": 3.62,
+    "pe": 23.31,
+    "pb": 3.64,
     "roe": null,
     "beta": null,
     "volatility": null
@@ -154418,7 +154589,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/399/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -154487,7 +154658,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/399/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -157213,7 +157384,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=009833&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -157282,7 +157453,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=009833&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -157577,10 +157748,10 @@
    "beneficiaries": 732,
    "beneficiaries_month": "2026-11",
    "stats": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "div_yield": null,
-    "pe": 16.08,
-    "pb": 3.06,
+    "pe": 16.29,
+    "pb": 3.1,
     "roe": null,
     "beta": null,
     "volatility": null
@@ -158069,10 +158240,10 @@
    "beneficiaries": 437,
    "beneficiaries_month": "2026-11",
    "stats": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "div_yield": null,
-    "pe": 20.7,
-    "pb": 2.09,
+    "pe": 20.97,
+    "pb": 2.11,
     "roe": null,
     "beta": null,
     "volatility": null
@@ -160323,7 +160494,7 @@
       "url": "https://etf.allianzgi.com.tw/etf-info/E0001",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -160392,7 +160563,7 @@
         "url": "https://etf.allianzgi.com.tw/etf-info/E0001",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -161607,7 +161778,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -161676,7 +161847,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -167281,7 +167452,7 @@
    "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "元大投信官網",
    "mgmt_fee": 0.9,
-   "mgmt_fee_text": "0.90%",
+   "mgmt_fee_text": "0.9%",
    "custodian_fee_text": "0.15%",
    "manager": "吳昭豪",
    "risk_class": "RR4",
@@ -167383,8 +167554,9 @@
    "holdings_source": "元大投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "投信投顧公會基金基本資料（2026-11）",
-   "beneficiaries_source": "投信投顧公會基金資料彙總表",
+   "fee_source": "元大投信官網",
+   "beneficiaries_source": "元大投信官網",
+   "beneficiaries_source_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00990A",
    "expense": null,
    "product": {
     "asset_class": "股票",
@@ -167452,7 +167624,6 @@
     "net": -10.28,
     "source": "投信投顧公會基金資料彙總表"
    },
-   "beneficiaries_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2201.aspx?pid=IN2221_01",
    "flows": {
     "start": "2026-12-21",
     "end": "2026-12-24",
@@ -168426,7 +168597,7 @@
       "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF23&qDate=2026%2F12%2F24",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -168495,7 +168666,7 @@
         "url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF23&qDate=2026%2F12%2F24",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -169559,7 +169730,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/500/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -169628,7 +169799,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/500/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -170509,7 +170680,7 @@
       "url": "https://etf.allianzgi.com.tw/etf-info/E0002",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -170578,7 +170749,7 @@
         "url": "https://etf.allianzgi.com.tw/etf-info/E0002",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -171667,7 +171838,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -171736,7 +171907,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -173954,7 +174125,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00999A&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T07:09:32+00:00"
+      "observed_at": "2026-12-25T17:06:14+00:00"
      }
     ],
     "reason_code": null,
@@ -174023,7 +174194,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00999A&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T07:09:32+00:00"
+        "observed_at": "2026-12-25T17:06:14+00:00"
        }
       ],
       "reason_code": null,
@@ -174300,11 +174471,11 @@
  ],
  "market_status": {
   "version": 1,
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "trade_date": "2026-12-24",
   "session": "closed",
-  "reason_code": "scheduled_closed",
-  "reason": "行憲紀念日",
+  "reason_code": "weekend",
+  "reason": "週末休市",
   "source_url": "https://openapi.twse.com.tw/v1/holidaySchedule/holidaySchedule",
   "expected_trade_date": "2026-12-24",
   "data_status": "current",
