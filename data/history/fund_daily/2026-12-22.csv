@@ -97,8 +97,8 @@ code,date,nav,aum,units,units_change,currency,source,source_url,observed_at,anno
 00740B,2026-12-22,37.274,868.85,2330971000.0,-2500000.0,TWD,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00740B,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
 00741B,2026-12-22,37.4743,4.92,13128000.0,0.0,TWD,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00741B,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
 00746B,2026-12-22,35.0744,910.69,2596464000.0,0.0,TWD,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00746B,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
-00749B,2026-12-22,30.4591,291.8,958000000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J002,2026-12-25T17:06:14+00:00,,2026-12-23T17:05:51+00:00
-00750B,2026-12-22,31.5403,51.1,162000000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J003,2026-12-25T17:06:14+00:00,,2026-12-23T17:05:51+00:00
+00749B,2026-12-22,30.4591,291.8,958000000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J002,2026-12-26T06:50:32+00:00,,2026-12-23T17:05:51+00:00
+00750B,2026-12-22,31.5403,51.1,162000000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J003,2026-12-26T06:50:32+00:00,,2026-12-23T17:05:51+00:00
 00751B,2026-12-22,30.459,1542.02,5062603000.0,3000000.0,TWD,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00751B,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
 00752,2026-12-22,20.74,47.85,230716000.0,0.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-24T17:06:37+00:00,,2026-12-23T17:05:51+00:00
 00753L,2026-12-22,7.06,55.25,782657000.0,0.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-24T17:06:37+00:00,,2026-12-23T17:05:51+00:00
@@ -115,9 +115,9 @@ code,date,nav,aum,units,units_change,currency,source,source_url,observed_at,anno
 00771,2026-12-22,14.82,2.11,14225000.0,0.0,TWD,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00771,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
 00772B,2026-12-22,32.9834,1087.72,3297790000.0,0.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-24T17:06:37+00:00,,2026-12-23T17:05:51+00:00
 00773B,2026-12-22,35.126,887.21,2525790000.0,0.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-24T17:06:37+00:00,,2026-12-23T17:05:51+00:00
-00777B,2026-12-22,31.6373,681.99,2155650000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J004,2026-12-25T17:06:14+00:00,,2026-12-23T17:05:51+00:00
-00778B,2026-12-22,33.3681,508.08,1522650000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J005,2026-12-25T17:06:14+00:00,,2026-12-23T17:05:51+00:00
-00779B,2026-12-22,27.48,333.79,1214650000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J006,2026-12-25T17:06:14+00:00,,2026-12-23T17:05:51+00:00
+00777B,2026-12-22,31.6373,681.99,2155650000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J004,2026-12-26T06:50:32+00:00,,2026-12-23T17:05:51+00:00
+00778B,2026-12-22,33.3681,508.08,1522650000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J005,2026-12-26T06:50:32+00:00,,2026-12-23T17:05:51+00:00
+00779B,2026-12-22,27.48,333.79,1214650000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J006,2026-12-26T06:50:32+00:00,,2026-12-23T17:05:51+00:00
 00783,2026-12-22,24.55,1.73,7031000.0,0.0,TWD,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00783,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
 00785B,2026-12-22,34.4037,365.7,1062966000.0,0.0,TWD,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00785B,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
 00786B,2026-12-22,32.1964,5.98,18566000.0,0.0,TWD,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00786B,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
@@ -127,8 +127,8 @@ code,date,nav,aum,units,units_change,currency,source,source_url,observed_at,anno
 00791B,2026-12-22,58.3711,164.08,281100000.0,0.0,TWD,復華投信官網,https://www.fhtrust.com.tw/api/assets?fundID=ETF18&qDate=2026%2F12%2F22,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
 00792B,2026-12-22,30.8639,753.42,2441115000.0,0.0,TWD,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/189/buyback,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
 00795B,2026-12-22,26.4426,376.57,1424098000.0,11000000.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-24T17:06:37+00:00,,2026-12-23T17:05:51+00:00
-00840B,2026-12-22,29.0717,17.28,59431000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J007,2026-12-25T17:06:14+00:00,,2026-12-23T17:05:51+00:00
-00841B,2026-12-22,27.7062,19.52,70440000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J009,2026-12-25T17:06:14+00:00,,2026-12-23T17:05:51+00:00
+00840B,2026-12-22,29.0717,17.28,59431000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J007,2026-12-26T06:50:32+00:00,,2026-12-23T17:05:51+00:00
+00841B,2026-12-22,27.7062,19.52,70440000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J009,2026-12-26T06:50:32+00:00,,2026-12-23T17:05:51+00:00
 00845B,2026-12-22,32.701,77.52,237051000.0,0.0,TWD,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00845B,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
 00846B,2026-12-22,35.6211,26.48,74350000.0,0.0,TWD,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00846B,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
 00848B,2026-12-22,33.3041,45.32,136066000.0,0.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-24T17:06:37+00:00,,2026-12-23T17:05:51+00:00
@@ -147,7 +147,7 @@ code,date,nav,aum,units,units_change,currency,source,source_url,observed_at,anno
 00882,2026-12-22,15.63,267.74,1713349000.0,-3000000.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-24T17:06:37+00:00,,2026-12-23T17:05:51+00:00
 00884B,2026-12-22,28.1663,21.39,75940000.0,0.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-24T17:06:37+00:00,,2026-12-23T17:05:51+00:00
 00885,2026-12-22,16.63,89.18,536238000.0,0.0,TWD,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00885,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
-00890B,2026-12-22,31.2076,5.54,17764000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J014,2026-12-25T17:06:14+00:00,,2026-12-23T17:05:51+00:00
+00890B,2026-12-22,31.2076,5.54,17764000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J014,2026-12-26T06:50:32+00:00,,2026-12-23T17:05:51+00:00
 00891,2026-12-22,27.83,652.59,2345090000.0,0.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
 00892,2026-12-22,29.53,125.73,425792000.0,0.0,TWD,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00892,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
 00894,2026-12-22,35.11,57.58,164009000.0,0.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
@@ -165,7 +165,7 @@ code,date,nav,aum,units,units_change,currency,source,source_url,observed_at,anno
 00920,2026-12-22,21.91,4.01,18280000.0,0.0,TWD,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00920,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
 00923,2026-12-22,32.61,322.69,989423000.0,1000000.0,TWD,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/365/buyback,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
 00924,2026-12-22,31.62,138.23,437103000.0,0.0,TWD,復華投信官網,https://www.fhtrust.com.tw/api/assets?fundID=ETF20&qDate=2026%2F12%2F22,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
-00926,2026-12-22,25.02,26.64,106482000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J016,2026-12-25T17:06:14+00:00,,2026-12-23T17:05:51+00:00
+00926,2026-12-22,25.02,26.64,106482000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J016,2026-12-26T06:50:32+00:00,,2026-12-23T17:05:51+00:00
 00927,2026-12-22,29.35,692.35,2358897000.0,6000000.0,TWD,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/366/buyback,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
 00928,2026-12-22,22.44,11.64,51856000.0,0.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
 00929,2026-12-22,23.34,1517.66,6502139000.0,0.0,TWD,復華投信官網,https://www.fhtrust.com.tw/api/assets?fundID=ETF21&qDate=2026%2F12%2F22,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
@@ -178,11 +178,11 @@ code,date,nav,aum,units,units_change,currency,source,source_url,observed_at,anno
 00940,2026-12-22,11.5,565.56,4918365000.0,0.0,TWD,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/00940,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
 00941,2026-12-22,21.92,91.25,416291000.0,0.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-24T17:06:37+00:00,,2026-12-23T17:05:51+00:00
 00944,2026-12-22,18.47,9.71,52581000.0,0.0,TWD,野村投信官網,https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00944&tab=basic,2026-12-22T17:28:51+00:00,2026-12-23,2026-12-22T17:28:51+00:00
-00945B,2026-12-22,14.5738,112.7,773318000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J018,2026-12-25T17:06:14+00:00,,2026-12-23T17:05:51+00:00
+00945B,2026-12-22,14.5738,112.7,773318000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J018,2026-12-26T06:50:32+00:00,,2026-12-23T17:05:51+00:00
 00946,2026-12-22,13.47,51.44,381746000.0,0.0,TWD,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/388/buyback,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
 00948B,2026-12-22,9.2065,393.98,4279427000.0,0.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-24T17:06:37+00:00,,2026-12-23T17:05:51+00:00
 00949,2026-12-22,19.69,36.12,183428000.0,0.0,TWD,復華投信官網,https://www.fhtrust.com.tw/api/assets?fundID=ETF22&qDate=2026%2F12%2F22,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
-00950B,2026-12-22,13.8761,578.05,4165809000.0,500000.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J019,2026-12-25T17:06:14+00:00,,2026-12-23T17:05:51+00:00
+00950B,2026-12-22,13.8761,578.05,4165809000.0,500000.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J019,2026-12-26T06:50:32+00:00,,2026-12-23T17:05:51+00:00
 00952,2026-12-22,14.17,35.25,248775000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J020,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
 00953B,2026-12-22,9.6015,431.22,4491175000.0,8000000.0,TWD,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/389/buyback,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
 00954,2026-12-22,13.88,19.75,142247000.0,0.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-24T17:06:37+00:00,,2026-12-23T17:05:51+00:00
@@ -203,7 +203,7 @@ code,date,nav,aum,units,units_change,currency,source,source_url,observed_at,anno
 009802,2026-12-22,15.84,77.64,489995000.0,0.0,TWD,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=009802,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
 009809,2026-12-22,15.37,4.67,30363000.0,0.0,TWD,富邦投信官網,https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=009809,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
 00980A,2026-12-22,16.82,144.78,860730000.0,0.0,TWD,野村投信官網,https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00980A&tab=basic,2026-12-22T17:28:51+00:00,2026-12-23,2026-12-22T17:28:51+00:00
-00980T,2026-12-22,11.29,8.57,75918000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J021,2026-12-25T17:06:14+00:00,,2026-12-23T17:05:51+00:00
+00980T,2026-12-22,11.29,8.57,75918000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J021,2026-12-26T06:50:32+00:00,,2026-12-23T17:05:51+00:00
 009811,2026-12-22,12.95,28.69,221450000.0,,TWD,統一投信官網,https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=50YTW,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
 009812,2026-12-22,12.71,11.36,89382000.0,0.0,TWD,野村投信官網,https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=009812&tab=basic,2026-12-22T17:28:51+00:00,2026-12-23,2026-12-22T17:28:51+00:00
 009813,2026-12-22,11.03,31.3,283824000.0,-2500000.0,TWD,貝萊德投信官網,https://www.blackrock.com/tw/products/345655/blackrock-ishares-s-p-500-top-50-etf,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
@@ -212,7 +212,7 @@ code,date,nav,aum,units,units_change,currency,source,source_url,observed_at,anno
 009819,2026-12-22,9.66,52.34,541745000.0,-1500000.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-24T17:06:37+00:00,,2026-12-23T17:05:51+00:00
 00981A,2026-12-22,20.17,2439.02,12091209000.0,,TWD,統一投信官網,https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=49YTW,2026-12-22T17:28:51+00:00,,2026-12-22T17:28:51+00:00
 00981D,2026-12-22,10.1081,46.38,458800000.0,0.0,TWD,中信投信官網,https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1,2026-12-24T17:06:37+00:00,,2026-12-23T17:05:51+00:00
-00981T,2026-12-22,11.05,30.2,273261000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J022,2026-12-25T17:06:14+00:00,,2026-12-23T17:05:51+00:00
+00981T,2026-12-22,11.05,30.2,273261000.0,0.0,TWD,凱基投信官網,https://www.kgifund.com.tw/Fund/RedemptionList?fundNo=J022,2026-12-26T06:50:32+00:00,,2026-12-23T17:05:51+00:00
 009820,2026-12-22,9.55,88.8,930202000.0,500000.0,TWD,元大投信官網,https://www.yuantaetfs.com/tradeInfo/pcf/009820,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00
 009821,2026-12-22,10.97,63.43,578340000.0,1500000.0,TWD,野村投信官網,https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=009821&tab=basic,2026-12-23T17:05:51+00:00,2026-12-24,2026-12-22T17:28:51+00:00
 009823,2026-12-22,10.34,32.6,315317000.0,0.0,TWD,群益投信官網,https://www.capitalfund.com.tw/etf/product/detail/501/buyback,2026-12-23T17:05:51+00:00,,2026-12-23T17:05:51+00:00

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:06:22+08:00",
+ "generated_at": "2026-12-26T14:50:42+08:00",
  "trade_date": "2026-12-24",
  "source": "live",
  "has_nav": true,
@@ -857,7 +857,7 @@
       "date_basis": "持股列 navDate／effectiveDate",
       "unverified_rows": 2,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00405A",
@@ -885,7 +885,7 @@
       "date_basis": "基金資產頁明示「資料日期」",
       "unverified_rows": 0,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00406A",
@@ -913,7 +913,7 @@
       "date_basis": "申購買回清單明示「淨值日期」",
       "unverified_rows": 4,
       "first_observed_at": "2026-12-25T15:09:31+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00418A",
@@ -969,7 +969,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 0,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00984A",
@@ -997,7 +997,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 8,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00985A",
@@ -1025,7 +1025,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 1,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00991A",
@@ -1081,7 +1081,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 1,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00995A",
@@ -1109,7 +1109,7 @@
       "date_basis": "申購買回清單明示「淨值日期」",
       "unverified_rows": 4,
       "first_observed_at": "2026-12-25T15:09:31+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00999A",
@@ -1137,7 +1137,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 5,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      }
     ],
     "stocks": [
@@ -2666,7 +2666,7 @@
       "date_basis": "持股列 navDate／effectiveDate",
       "unverified_rows": 2,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00405A",
@@ -2694,7 +2694,7 @@
       "date_basis": "基金資產頁明示「資料日期」",
       "unverified_rows": 0,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00406A",
@@ -2722,7 +2722,7 @@
       "date_basis": "申購買回清單明示「淨值日期」",
       "unverified_rows": 4,
       "first_observed_at": "2026-12-25T15:09:31+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00418A",
@@ -2778,7 +2778,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 0,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00984A",
@@ -2806,7 +2806,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 8,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00985A",
@@ -2834,7 +2834,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 1,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00991A",
@@ -2890,7 +2890,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 1,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00995A",
@@ -2918,7 +2918,7 @@
       "date_basis": "申購買回清單明示「淨值日期」",
       "unverified_rows": 4,
       "first_observed_at": "2026-12-25T15:09:31+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00999A",
@@ -2946,7 +2946,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 5,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      }
     ],
     "stocks": [
@@ -5707,7 +5707,7 @@
       "date_basis": "持股列 navDate／effectiveDate",
       "unverified_rows": 2,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00405A",
@@ -5735,7 +5735,7 @@
       "date_basis": "基金資產頁明示「資料日期」",
       "unverified_rows": 0,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00406A",
@@ -5763,7 +5763,7 @@
       "date_basis": "申購買回清單明示「淨值日期」",
       "unverified_rows": 4,
       "first_observed_at": "2026-12-25T15:09:31+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00418A",
@@ -5819,7 +5819,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 0,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00984A",
@@ -5847,7 +5847,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 8,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00985A",
@@ -5875,7 +5875,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 1,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00991A",
@@ -5931,7 +5931,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 1,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00995A",
@@ -5959,7 +5959,7 @@
       "date_basis": "申購買回清單明示「淨值日期」",
       "unverified_rows": 4,
       "first_observed_at": "2026-12-25T15:09:31+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      },
      {
       "code": "00999A",
@@ -5987,7 +5987,7 @@
       "date_basis": "清單另列 CPcfdate；持股依淨值日期 CNavDt 保存",
       "unverified_rows": 5,
       "first_observed_at": "2026-12-25T01:06:36+08:00",
-      "observed_at": "2026-12-26T01:06:13+08:00"
+      "observed_at": "2026-12-26T14:50:32+08:00"
      }
     ],
     "stocks": []
@@ -6767,7 +6767,7 @@
       "url": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=TW00000401A1&country=tw&role=twetf&language=zh&userLoggedIn=false",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -6836,7 +6836,7 @@
         "url": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=TW00000401A1&country=tw&role=twetf&language=zh&userLoggedIn=false",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -7949,7 +7949,7 @@
       "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=63YTW",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -8018,7 +8018,7 @@
         "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=63YTW",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -8985,7 +8985,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00405A",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -9054,7 +9054,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00405A",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -9589,7 +9589,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -9658,7 +9658,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -10717,13 +10717,13 @@
    "index_name": null,
    "listed_date": "2026-09-02",
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（預估淨值）",
+   "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": null,
+   "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "最高為1.40%",
-   "custodian_fee_text": "最高為0.140%",
+   "mgmt_fee_text": "1.20%~1.40%",
+   "custodian_fee_text": "0.10%~0.14%",
    "manager": "胡家菱",
    "risk_class": "RR4",
    "beneficiaries": 55664,
@@ -10824,7 +10824,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": null,
    "product": {
@@ -13515,7 +13515,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/504/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -13584,7 +13584,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/504/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -14212,13 +14212,13 @@
    "index_name": null,
    "listed_date": "2026-11-11",
    "source_time": "20261224 16:59:59",
-   "nav_source": "復華投信官網（正式淨值）",
+   "nav_source": "投信投顧公會（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF27&qDate=2026%2F12%2F24",
+   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
    "aum_source": "復華投信官網",
    "mgmt_fee": 1.2,
-   "mgmt_fee_text": "1.20%",
-   "custodian_fee_text": "0.035%",
+   "mgmt_fee_text": "1.20％",
+   "custodian_fee_text": "0.035％",
    "manager": "戎宜蘋",
    "risk_class": "RR4",
    "beneficiaries": 29280,
@@ -14319,7 +14319,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-24",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": null,
    "product": {
@@ -17332,7 +17332,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0050",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -17401,7 +17401,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0050",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -17932,7 +17932,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0051",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -18001,7 +18001,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0051",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -18524,7 +18524,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=0052",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -18593,7 +18593,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=0052",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -19124,7 +19124,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0053",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -19193,7 +19193,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0053",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -19675,7 +19675,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0055",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -19744,7 +19744,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0055",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -20275,7 +20275,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0056",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -20344,7 +20344,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0056",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -20867,7 +20867,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=0057",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -20936,7 +20936,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=0057",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -21382,7 +21382,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0061",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -21451,7 +21451,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/0061",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -21982,7 +21982,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/006201",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -22051,7 +22051,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/006201",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -22582,7 +22582,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/006203",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -22651,7 +22651,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/006203",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -23512,7 +23512,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=006205",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -23581,7 +23581,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=006205",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -24107,7 +24107,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/006206",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -24176,7 +24176,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/006206",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -24459,13 +24459,13 @@
    "index_name": "滬深300指數",
    "listed_date": "2012-06-22",
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（正式淨值）",
+   "nav_source": "投信投顧公會（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF01&qDate=2026%2F12%2F24",
+   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
    "aum_source": "復華投信官網",
    "mgmt_fee": 0.75,
-   "mgmt_fee_text": "0.750%",
-   "custodian_fee_text": "0.100%",
+   "mgmt_fee_text": "0.75%",
+   "custodian_fee_text": "0.10%",
    "manager": "廖崇文",
    "risk_class": "RR5",
    "beneficiaries": 1662,
@@ -24566,7 +24566,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-24",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -25286,7 +25286,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=006208",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -25355,7 +25355,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=006208",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -26145,7 +26145,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00631L",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -26214,7 +26214,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00631L",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -26651,7 +26651,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00632R",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -26720,7 +26720,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00632R",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -27184,7 +27184,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00633L",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -27253,7 +27253,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00633L",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -27699,7 +27699,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00634R",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -27768,7 +27768,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00634R",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -29227,7 +29227,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00637L",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -29296,7 +29296,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00637L",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -29684,7 +29684,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00638R",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -29753,7 +29753,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00638R",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -30271,7 +30271,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00639",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -30340,7 +30340,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00639",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -30786,7 +30786,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00640L",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -30855,7 +30855,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00640L",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -31301,7 +31301,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00641R",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -31370,7 +31370,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00641R",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -32129,7 +32129,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/069/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -32198,7 +32198,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/069/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -33042,7 +33042,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00645",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -33111,7 +33111,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00645",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -34755,13 +34755,13 @@
    "index_name": "恒指槓桿指數",
    "listed_date": "2016-01-27",
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（正式淨值）",
+   "nav_source": "投信投顧公會（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF03&qDate=2026%2F12%2F24",
+   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
    "aum_source": "復華投信官網",
    "mgmt_fee": 0.95,
-   "mgmt_fee_text": "0.950%",
-   "custodian_fee_text": "0.170%",
+   "mgmt_fee_text": "0.95%",
+   "custodian_fee_text": "0.17%",
    "manager": "廖崇文",
    "risk_class": "RR5",
    "beneficiaries": 2353,
@@ -34790,7 +34790,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-24",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -35270,13 +35270,13 @@
    "index_name": "恒指短倉指數",
    "listed_date": "2016-01-27",
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（正式淨值）",
+   "nav_source": "投信投顧公會（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF04&qDate=2026%2F12%2F24",
+   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
    "aum_source": "復華投信官網",
    "mgmt_fee": 0.95,
-   "mgmt_fee_text": "0.950%",
-   "custodian_fee_text": "0.170%",
+   "mgmt_fee_text": "0.95%",
+   "custodian_fee_text": "0.17%",
    "manager": "廖崇文",
    "risk_class": "RR5",
    "beneficiaries": 347,
@@ -35296,7 +35296,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-24",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -39300,7 +39300,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00661",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -39369,7 +39369,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00661",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -40963,7 +40963,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00665L",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -41032,7 +41032,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00665L",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -41448,7 +41448,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00666R",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -41517,7 +41517,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00666R",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -44373,7 +44373,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00675L",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -44442,7 +44442,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00675L",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -44879,7 +44879,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00676R",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -44948,7 +44948,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00676R",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -47929,7 +47929,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/094/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -47998,7 +47998,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/094/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -48435,7 +48435,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/095/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -48504,7 +48504,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/095/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -50777,7 +50777,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00692",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -50846,7 +50846,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00692",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -53631,7 +53631,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00700",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -53700,7 +53700,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00700",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -56352,9 +56352,9 @@
    "index_name": "彭博1至5年期美元高收益債券(不含中國)發行量五億美元產業10%上限指數",
    "listed_date": "2017-08-21",
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（預估淨值）",
+   "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": null,
+   "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
    "mgmt_fee_text": "0.26%~0.40%",
@@ -56459,7 +56459,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -56862,9 +56862,9 @@
    "index_name": "彭博新興市場10年期以上美元投資等級債券(不含中國)國家10%上限指數",
    "listed_date": "2017-08-21",
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（預估淨值）",
+   "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": null,
+   "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
    "mgmt_fee_text": "0.25%~0.45%",
@@ -56969,7 +56969,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -57372,9 +57372,9 @@
    "index_name": "富時NAREIT抵押權型不動產投資信託指數",
    "listed_date": "2017-08-21",
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（預估淨值）",
+   "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": null,
+   "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
    "mgmt_fee_text": "0.25%~0.35%",
@@ -57479,7 +57479,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -58130,7 +58130,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00713",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -58199,7 +58199,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00713",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -64098,7 +64098,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00730",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -64167,7 +64167,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00730",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -64450,9 +64450,9 @@
    "index_name": "富時台灣高股息低波動指數",
    "listed_date": "2018-04-20",
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（正式淨值）",
+   "nav_source": "投信投顧公會（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF08&qDate=2026%2F12%2F24",
+   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
    "mgmt_fee_text": "0.30%~0.45%",
@@ -64557,7 +64557,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-24",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -65282,7 +65282,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00733",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -65351,7 +65351,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00733",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -73511,15 +73511,15 @@
    "fee": 0.76,
    "aum": 2.81,
    "units": 5525000.0,
-   "index_name": "彭博15年期以上美元能源業公司債券指數",
-   "listed_date": "2018-11-14",
+   "index_name": null,
+   "listed_date": null,
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（預估淨值）",
+   "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": null,
+   "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "0.20%~0.40%",
+   "mgmt_fee_text": "0.2%~0.4%",
    "custodian_fee_text": "0.06%~0.11%",
    "manager": "劉昌祚",
    "risk_class": "RR3",
@@ -73621,7 +73621,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -74000,15 +74000,15 @@
    "fee": 0.59,
    "aum": 25.61,
    "units": 47525000.0,
-   "index_name": "彭博15年期以上美元製藥業公司債券指數",
-   "listed_date": "2018-11-14",
+   "index_name": null,
+   "listed_date": null,
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（預估淨值）",
+   "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": null,
+   "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "0.20%~0.40%",
+   "mgmt_fee_text": "0.2%~0.4%",
    "custodian_fee_text": "0.06%~0.11%",
    "manager": "廖崇文",
    "risk_class": "RR2",
@@ -74110,7 +74110,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -74489,12 +74489,12 @@
    "fee": 0.35,
    "aum": 223.09,
    "units": 435020000.0,
-   "index_name": "彭博新興市場美元精選信用債券指數",
-   "listed_date": "2018-11-14",
+   "index_name": null,
+   "listed_date": null,
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（預估淨值）",
+   "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": null,
+   "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
    "mgmt_fee_text": "0.25%~0.45%",
@@ -74599,7 +74599,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -76661,12 +76661,12 @@
    "fee": 0.17,
    "aum": 374.95,
    "units": 771600000.0,
-   "index_name": "彭博20年期(以上)美國公債指數",
-   "listed_date": "2019-01-28",
+   "index_name": null,
+   "listed_date": null,
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（預估淨值）",
+   "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": null,
+   "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
    "mgmt_fee_text": "0.10%~0.12%",
@@ -76771,7 +76771,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -81823,7 +81823,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00783",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -81892,7 +81892,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00783",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -84212,12 +84212,12 @@
    "fee": 0.31,
    "aum": 233.12,
    "units": 497100000.0,
-   "index_name": "彭博20年期以上美元A3級以上公司債流動性指數",
-   "listed_date": "2019-03-20",
+   "index_name": null,
+   "listed_date": null,
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（預估淨值）",
+   "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": null,
+   "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
    "mgmt_fee_text": "0.20%~0.40%",
@@ -84322,7 +84322,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -84722,15 +84722,15 @@
    "fee": 0.37,
    "aum": 164.02,
    "units": 281100000.0,
-   "index_name": "彭博1至5年期美元特選信用債券指數",
-   "listed_date": "2019-03-20",
+   "index_name": null,
+   "listed_date": null,
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（預估淨值）",
+   "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": null,
+   "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "0.20%~0.40%",
+   "mgmt_fee_text": "0.2%~0.4%",
    "custodian_fee_text": "0.06%~0.11%",
    "manager": "許忠成",
    "risk_class": "RR3",
@@ -84832,7 +84832,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -91383,7 +91383,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00850",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -91452,7 +91452,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00850",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -98883,16 +98883,16 @@
    "fee": 0.77,
    "aum": 40.66,
    "units": 183288000.0,
-   "index_name": "中証5G通信主題指數",
-   "listed_date": "2020-07-22",
+   "index_name": null,
+   "listed_date": null,
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（正式淨值）",
+   "nav_source": "投信投顧公會（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF19&qDate=2026%2F12%2F24",
+   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
    "aum_source": "復華投信官網",
    "mgmt_fee": 0.9,
-   "mgmt_fee_text": "0.900%",
-   "custodian_fee_text": "0.100%",
+   "mgmt_fee_text": "0.90%",
+   "custodian_fee_text": "0.10%",
    "manager": "吳允翔",
    "risk_class": "RR5",
    "beneficiaries": 14031,
@@ -98993,7 +98993,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-24",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -101307,7 +101307,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00885",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -101376,7 +101376,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00885",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -103293,7 +103293,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -103362,7 +103362,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -103885,7 +103885,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00892",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -103954,7 +103954,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00892",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -104884,7 +104884,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -104953,7 +104953,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -105981,7 +105981,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -106050,7 +106050,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -107823,7 +107823,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00900",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -107892,7 +107892,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=00900",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -112351,7 +112351,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -112420,7 +112420,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -114816,7 +114816,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/195/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -114885,7 +114885,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/195/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -116673,7 +116673,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/365/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -116742,7 +116742,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/365/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -117025,9 +117025,9 @@
    "index_name": "標普500成長指數",
    "listed_date": "2023-04-26",
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（預估淨值）",
+   "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": null,
+   "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
    "mgmt_fee_text": "0.35%~0.45%",
@@ -117132,7 +117132,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -118133,7 +118133,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/366/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -118202,7 +118202,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/366/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -118725,7 +118725,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -118794,7 +118794,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -119077,9 +119077,9 @@
    "index_name": "臺灣指數公司特選臺灣上市上櫃科技優息指數",
    "listed_date": "2023-06-09",
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（正式淨值）",
+   "nav_source": "投信投顧公會（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF21&qDate=2026%2F12%2F24",
+   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
    "mgmt_fee_text": "0.30%~0.35%",
@@ -119184,7 +119184,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-24",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -121517,7 +121517,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -121586,7 +121586,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -122109,7 +122109,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00935&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -122178,7 +122178,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00935&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -123922,7 +123922,7 @@
       "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=46YTW",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -123991,7 +123991,7 @@
         "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=46YTW",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -124527,7 +124527,7 @@
       "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00940",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -124596,7 +124596,7 @@
         "url": "https://www.yuantaetfs.com/tradeInfo/pcf/00940",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -126167,7 +126167,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00944&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -126236,7 +126236,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00944&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -127127,7 +127127,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/388/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -127196,7 +127196,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/388/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -128182,12 +128182,12 @@
    "fee": 0.85,
    "aum": 35.78,
    "units": 182928000.0,
-   "index_name": "NYSE FactSet 日本護城河優勢龍頭企業指數",
+   "index_name": "NYSE FactSet日本護城河優勢龍頭企業指數",
    "listed_date": "2024-07-01",
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（正式淨值）",
+   "nav_source": "投信投顧公會（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF22&qDate=2026%2F12%2F24",
+   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
    "mgmt_fee_text": "0.55%~0.60%",
@@ -128292,7 +128292,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-24",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": {
     "year": 2025,
@@ -138264,7 +138264,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00972&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -138333,7 +138333,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00972&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -139654,7 +139654,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=009802",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -139723,7 +139723,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=009802",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -142263,7 +142263,7 @@
       "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=009809",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -142332,7 +142332,7 @@
         "url": "https://websys.fsit.com.tw/FubonETF/Fund/Assets.aspx?stkId=009809",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -142848,7 +142848,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00980A&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -142917,7 +142917,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00980A&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -145235,7 +145235,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=009812&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -145304,7 +145304,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=009812&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -148521,7 +148521,7 @@
       "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=49YTW",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -148590,7 +148590,7 @@
         "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=49YTW",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -154589,7 +154589,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/399/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -154658,7 +154658,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/399/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -157384,7 +157384,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=009833&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -157453,7 +157453,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=009833&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -160494,7 +160494,7 @@
       "url": "https://etf.allianzgi.com.tw/etf-info/E0001",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -160563,7 +160563,7 @@
         "url": "https://etf.allianzgi.com.tw/etf-info/E0001",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -161778,7 +161778,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -161847,7 +161847,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -163503,15 +163503,15 @@
    "aum": 18.5,
    "units": 130177000.0,
    "index_name": null,
-   "listed_date": "2026-04-15",
+   "listed_date": null,
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（預估淨值）",
+   "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": null,
+   "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "最高為0.70%",
-   "custodian_fee_text": "最高為0.100%",
+   "mgmt_fee_text": "0.60%~0.70%",
+   "custodian_fee_text": "0.06%~0.10%",
    "manager": "黃媛君",
    "risk_class": "RR2",
    "beneficiaries": 2200,
@@ -163612,7 +163612,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": null,
    "product": {
@@ -168364,13 +168364,13 @@
    "index_name": null,
    "listed_date": "2025-12-18",
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（正式淨值）",
+   "nav_source": "投信投顧公會（正式淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": "https://www.fhtrust.com.tw/api/assets?fundID=ETF23&qDate=2026%2F12%2F24",
+   "nav_source_url": "https://www.sitca.org.tw/ROC/Industry/IN2106.aspx?pid=IN2213_02",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "最高為1.00%",
-   "custodian_fee_text": "最高為0.040%",
+   "mgmt_fee_text": "0.80%~1.00%",
+   "custodian_fee_text": "0.035%~0.040%",
    "manager": "呂宏宇",
    "risk_class": "RR4",
    "beneficiaries": 333953,
@@ -168471,7 +168471,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-24",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": null,
    "product": {
@@ -169730,7 +169730,7 @@
       "url": "https://www.capitalfund.com.tw/etf/product/detail/500/buyback",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -169799,7 +169799,7 @@
         "url": "https://www.capitalfund.com.tw/etf/product/detail/500/buyback",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -170680,7 +170680,7 @@
       "url": "https://etf.allianzgi.com.tw/etf-info/E0002",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -170749,7 +170749,7 @@
         "url": "https://etf.allianzgi.com.tw/etf-info/E0002",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -171838,7 +171838,7 @@
       "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
       "announced": null,
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -171907,7 +171907,7 @@
         "url": "https://www.ctbcinvestments.com.tw/Product/List?Kind=2&ProductEtfNo=1",
         "announced": null,
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
@@ -173222,15 +173222,15 @@
    "aum": 65.2,
    "units": 425609000.0,
    "index_name": null,
-   "listed_date": "2026-04-15",
+   "listed_date": null,
    "source_time": "20261224 16:59:58",
-   "nav_source": "復華投信官網（預估淨值）",
+   "nav_source": "證交所（投信預估淨值）",
    "nav_date": "2026-12-24",
-   "nav_source_url": null,
+   "nav_source_url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "aum_source": "復華投信官網",
    "mgmt_fee": null,
-   "mgmt_fee_text": "最高為1.20%",
-   "custodian_fee_text": "最高為0.140%",
+   "mgmt_fee_text": "1.00%~1.20%",
+   "custodian_fee_text": "0.10%~0.14%",
    "manager": "張正宇",
    "risk_class": "RR4",
    "beneficiaries": 32574,
@@ -173331,7 +173331,7 @@
    "holdings_source": "復華投信官網",
    "holdings_date": "2026-12-23",
    "units_change": null,
-   "fee_source": "復華投信官網",
+   "fee_source": "投信投顧公會基金基本資料（2026-11）",
    "beneficiaries_source": "投信投顧公會基金資料彙總表",
    "expense": null,
    "product": {
@@ -174125,7 +174125,7 @@
       "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00999A&tab=basic",
       "announced": "2026-12-28",
       "first_observed_at": "2026-12-24T17:06:37+00:00",
-      "observed_at": "2026-12-25T17:06:14+00:00"
+      "observed_at": "2026-12-26T06:50:32+00:00"
      }
     ],
     "reason_code": null,
@@ -174194,7 +174194,7 @@
         "url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00999A&tab=basic",
         "announced": "2026-12-28",
         "first_observed_at": "2026-12-24T17:06:37+00:00",
-        "observed_at": "2026-12-25T17:06:14+00:00"
+        "observed_at": "2026-12-26T06:50:32+00:00"
        }
       ],
       "reason_code": null,
